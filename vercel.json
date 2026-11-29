@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/:path((?:%[Ee]2|%[Ee][Ff]|[\\u200B-\\u200F\\u202A-\\u202E\\u2060\\uFEFF]).*)",
-      "destination": "/",
-      "permanent": false
-    }
-  ]
-}
