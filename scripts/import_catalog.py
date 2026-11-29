@@ -6,10 +6,12 @@ from pathlib import Path
 BASE="https://store.brewology.com/ps4/"
 class Links(HTMLParser):
     def __init__(self):
-        super().__init__(); self.links=[]; self.current=None; self.images=[]
+        super().__init__(); self.links=[]; self.current=None; self.images=[]; self.descriptions=[]; self.paragraph=None
     def handle_starttag(self, tag, attrs):
         attrs=dict(attrs)
         if tag=="meta" and attrs.get("property")=="og:image": self.images.append((10,attrs.get("content","")))
+        if tag=="meta" and (attrs.get("property")=="og:description" or attrs.get("name")=="description"): self.descriptions.append(attrs.get("content",""))
+        if tag=="p": self.paragraph=""
         if tag=="img":
             src=attrs.get("data-src") or attrs.get("src","")
             label=(attrs.get("class","")+" "+attrs.get("alt","")+" "+src).lower()
@@ -20,7 +22,10 @@ class Links(HTMLParser):
             self.current=[dict(attrs).get("href",""),""]
     def handle_data(self, data):
         if self.current is not None: self.current[1]+=data
+        if self.paragraph is not None: self.paragraph+=data
     def handle_endtag(self, tag):
+        if tag=="p" and self.paragraph is not None:
+            self.descriptions.append(self.paragraph); self.paragraph=None
         if tag=="a" and self.current is not None:
             self.links.append(self.current); self.current=None
 def fetch(url):
@@ -56,8 +61,19 @@ for href,label in root:
             pkgs=[urljoin(url,h) for h,t in links if urlparse(urljoin(url,h)).path.lower().endswith(".pkg") and urlparse(urljoin(url,h)).scheme=="https"]
             if pkgs:
                 entries[url]={"n":name,"c":cats[key],"d":"Homebrew PS4 — consulte a fonte para informações.","u":url,"pkg":pkgs[0],"versions":list(dict.fromkeys(pkgs))}
+                descriptions=[" ".join(t.split()) for t in parsed.descriptions]
+                descriptions=[t for t in descriptions if len(t)>=45 and not any(w in t.lower() for w in ("cookie","copyright","all rights reserved","brewology.com","privacy policy","please login","playstation store brewology"))]
+                if descriptions:
+                    entries[url]["d"]=max(descriptions,key=len)[:1500]
+                    entries[url]["description_source"]="Brewology"
                 candidates=[urljoin(url,src) for score,src in sorted(parsed.images,reverse=True) if score>=5 and src and urlparse(urljoin(url,src)).scheme=="https"]
                 if candidates: entries[url]["image"]=candidates[0]
 if not entries: raise SystemExit("No packages found; existing catalog preserved")
-Path("catalog.json").write_text(json.dumps(list(entries.values()),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+previous=json.loads(Path("catalog.json").read_text()) if Path("catalog.json").exists() else []
+merged={x["u"]:x for x in previous}
+for url,item in entries.items():
+    old=merged.get(url,{})
+    if old.get("description_source") and not item.get("description_source"): item.pop("d",None)
+    merged[url]={**old,**item}
+Path("catalog.json").write_text(json.dumps(list(merged.values()),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("Imported",len(entries),"projects")
