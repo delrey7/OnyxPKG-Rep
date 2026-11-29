@@ -1662,7 +1662,9 @@
       "https://github.com/VityaSchel/ps4-app-merge-pkgs/releases/download/v1.0.2/IV0000-PKGM40924_00-MERGEFILES000000.pkg"
     ],
     "v": "v1.0.2",
-    "developer": "VityaSchel"
+    "developer": "VityaSchel",
+    "image": "https://raw.githubusercontent.com/VityaSchel/ps4-app-merge-pkgs/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "CyreneLauncher",
@@ -1688,7 +1690,9 @@
       "https://github.com/FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer/releases/download/v01.02/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg"
     ],
     "v": "v01.02",
-    "developer": "FourZeroCode"
+    "developer": "FourZeroCode",
+    "image": "https://raw.githubusercontent.com/FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "PlaytubePS4",
@@ -1727,7 +1731,9 @@
       "https://github.com/AldySan/ps4_remote_pkg_installer_nextgen/releases/download/v0.0.10/RemotePkgInstallerNextGen-0.0.10.pkg"
     ],
     "v": "v0.0.10",
-    "developer": "AldySan"
+    "developer": "AldySan",
+    "image": "https://raw.githubusercontent.com/AldySan/ps4_remote_pkg_installer_nextgen/dev/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "OpenOrbis-PS4-Toolchain",
@@ -1753,7 +1759,9 @@
       "https://github.com/marcussacana/PS4-OpenOrbis-Mono/releases/download/2.0/IV0000-MONO00001_00-MONOSAMPLE000000.pkg"
     ],
     "v": "2.0",
-    "developer": "marcussacana"
+    "developer": "marcussacana",
+    "image": "https://raw.githubusercontent.com/marcussacana/PS4-OpenOrbis-Mono/OpenGL/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "AJ-GeforceNow-PS4",
@@ -1779,7 +1787,9 @@
       "https://github.com/helloitu/aether-llm/releases/download/v0.87/Aether-v0.87.pkg"
     ],
     "v": "v0.87",
-    "developer": "helloitu"
+    "developer": "helloitu",
+    "image": "https://raw.githubusercontent.com/helloitu/aether-llm/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "SRB2-PS4",
@@ -1792,7 +1802,9 @@
       "https://github.com/iHaiDeeZ/SRB2-PS4/releases/download/v01.02/SRB2-PS4-v01.02.pkg"
     ],
     "v": "v01.02",
-    "developer": "iHaiDeeZ"
+    "developer": "iHaiDeeZ",
+    "image": "https://raw.githubusercontent.com/iHaiDeeZ/SRB2-PS4/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "ehpit-Projeto-1",
