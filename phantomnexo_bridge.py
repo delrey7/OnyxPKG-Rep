@@ -3,7 +3,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200); self.send_header("Content-Type","text/html; charset=utf-8"); self.end_headers()
-        self.wfile.write(b'''<meta name="viewport" content="width=device-width"><h2>PhantomNexo FTP</h2><form method="post"><label>IP PS4 <input name="ip" required></label><br><label>Porta <input name="port" value="2121" required></label><br><label>Link PKG <input name="url" id="url" required></label><br><button>Enviar para /data/pkg/</button></form><script>document.getElementById("url").value=new URLSearchParams(location.search).get("url")||""</script>''')
+        self.wfile.write(b'''<meta name="viewport" content="width=device-width"><h2>PhantomNexo FTP</h2><form method="post"><label>IP PS4 <input name="ip" id="ip" required></label><br><label>Porta <input name="port" id="port" value="2121" required></label><br><label>Link PKG <input name="url" id="url" required></label><br><button>Enviar para /data/pkg/</button></form><script>var q=new URLSearchParams(location.search);document.getElementById("url").value=q.get("url")||"";document.getElementById("ip").value=q.get("ip")||"";document.getElementById("port").value=q.get("port")||"2121"</script>''')
     def do_POST(self):
         try:
             if self.headers.get("Origin") not in (None,"http://127.0.0.1:8765"): raise ValueError("Origem invalida")
