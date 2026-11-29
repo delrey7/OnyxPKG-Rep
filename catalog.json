@@ -1554,7 +1554,9 @@
       "https://github.com/bucanero/apollo-ps4/releases/download/v2.4.0/IV0000-APOL00004_00-APOLLO0000000PS4.pkg"
     ],
     "v": "v2.4.0",
-    "developer": "bucanero"
+    "developer": "bucanero",
+    "image": "https://raw.githubusercontent.com/bucanero/apollo-ps4/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "PS4_Tools",
@@ -1593,7 +1595,9 @@
       "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.1.0/NULL_store-PS4-1.1.pkg"
     ],
     "v": "v1.1.0",
-    "developer": "lastrowcritic"
+    "developer": "lastrowcritic",
+    "image": "https://raw.githubusercontent.com/lastrowcritic/null-store-ps4/main/sce_sys/icon0.png",
+    "image_source": "Repositório oficial"
   },
   {
     "n": "ps4-plugins-manager",
