@@ -1,4 +1,5 @@
 {
+  "https://gofile.io/d/DzcZ6A4S": "Resposta HTML — revisar",
   "https://store.brewology.com/dl/28685/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg": "Resposta OK (HEAD)",
   "https://store.brewology.com/dl/28668/moonlight-mp-ps4_3.42.pkg": "Resposta OK (HEAD)",
   "https://store.brewology.com/dl/28655/ORBIT-PS4-1.3.0-TEST.pkg": "Resposta OK (HEAD)",
@@ -50,7 +51,7 @@
   "https://store.brewology.com/dl/18119/IV0000-YQII00001_00-YAMAGIQUAKEII000.pkg": "Resposta OK (HEAD)",
   "https://store.brewology.com/dl/15785/IV0000-AONI00001_00-AOONIPS4PORT0000.pkg": "Resposta OK (HEAD)",
   "https://store.brewology.com/dl/16628/PsyDoom-PS4-0.02.pkg": "Resposta OK (HEAD)",
-  "https://store.brewology.com/dl/16513/IV0000-SSAM00001_00-SERIOUSSAMTFE001.pkg": "Não confirmado (429)",
+  "https://store.brewology.com/dl/16513/IV0000-SSAM00001_00-SERIOUSSAMTFE001.pkg": "Resposta OK (HEAD)",
   "https://store.brewology.com/dl/16522/SeriousSam-TFE-PS4-Alpha-0.04-external.pkg": "Não confirmado (429)",
   "https://store.brewology.com/dl/16492/Doom3-PS4-Playable-Alpha-0.18.pkg": "Não confirmado (429)",
   "https://store.brewology.com/dl/18134/hero_v1.63.pkg": "Não confirmado (429)",
@@ -150,5 +151,17 @@
   "https://github.com/giruai/nexo-x4/releases/download/v0.2.2/Nexo-X4-v0.2.2-ps4.pkg": "Resposta OK (HEAD)",
   "https://github.com/Pauloxzak/atlas-trophy-tool/releases/download/v1.0.3/Atlas-Trophy-Tool-v1.0.3.pkg": "Resposta OK (HEAD)",
   "https://github.com/shanerm420/OpenOrbis-ARM64-Kit/releases/download/v0.1.0/IV0000-BREW00083_00-HELLOWORLD000000.pkg": "Resposta OK (HEAD)",
-  "https://github.com/apexlions16/OrbisShelf/releases/download/v0.2.0/OrbisShelf-v0.2.0.pkg": "Resposta OK (HEAD)"
+  "https://github.com/apexlions16/OrbisShelf/releases/download/v0.2.0/OrbisShelf-v0.2.0.pkg": "Resposta OK (HEAD)",
+  "https://store.brewology.com/dl/16240/AnyPad-PS4-0.3.2-beta.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/14291/controller-3-to-4-bridge-1.4.0.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/6125/AnyController.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/6050/ezremote-server-1.01.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/11541/control4free-ps3-xbox360-usb-v0_7.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/19625/ps4drive.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/6152/ps4-plugins-mgr-installer.elf": "Não confirmado (429)",
+  "https://store.brewology.com/dl/6295/Descent-I-II-PS4-v0.07.zip": "Não confirmado (429)",
+  "https://store.brewology.com/dl/16592/DualSense-PS4.bin": "Não confirmado (429)",
+  "https://store.brewology.com/dl/19624/keepawake_ps4_v1.5.0.bin": "Não confirmado (429)",
+  "https://store.brewology.com/dl/6150/fan_control.elf": "Não confirmado (429)",
+  "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg": "Resposta OK (HEAD)"
 }

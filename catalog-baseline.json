@@ -1,4 +1,5 @@
 {
+  "Kick IPTV": "https://gofile.io/d/DzcZ6A4S",
   "FPKGi+": "https://store.brewology.com/dl/28685/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
   "Moonlight MP": "https://store.brewology.com/dl/28668/moonlight-mp-ps4_3.42.pkg",
   "ORBIT": "https://store.brewology.com/dl/28655/ORBIT-PS4-1.3.0-TEST.pkg",
@@ -150,5 +151,17 @@
   "nexo-x4": "https://github.com/giruai/nexo-x4/releases/download/v0.2.2/Nexo-X4-v0.2.2-ps4.pkg",
   "atlas-trophy-tool": "https://github.com/Pauloxzak/atlas-trophy-tool/releases/download/v1.0.3/Atlas-Trophy-Tool-v1.0.3.pkg",
   "OpenOrbis-ARM64-Kit": "https://github.com/shanerm420/OpenOrbis-ARM64-Kit/releases/download/v0.1.0/IV0000-BREW00083_00-HELLOWORLD000000.pkg",
-  "OrbisShelf": "https://github.com/apexlions16/OrbisShelf/releases/download/v0.2.0/OrbisShelf-v0.2.0.pkg"
+  "OrbisShelf": "https://github.com/apexlions16/OrbisShelf/releases/download/v0.2.0/OrbisShelf-v0.2.0.pkg",
+  "AnyPad": "https://store.brewology.com/dl/16240/AnyPad-PS4-0.3.2-beta.elf",
+  "DualShock 3 bridge": "https://store.brewology.com/dl/14291/controller-3-to-4-bridge-1.4.0.elf",
+  "AnyController": "https://store.brewology.com/dl/6125/AnyController.elf",
+  "ezRemote Server": "https://store.brewology.com/dl/6050/ezremote-server-1.01.elf",
+  "Xbox 360 USB": "https://store.brewology.com/dl/11541/control4free-ps3-xbox360-usb-v0_7.elf",
+  "PS4Drive": "https://store.brewology.com/dl/19625/ps4drive.elf",
+  "Plugins Mgr": "https://store.brewology.com/dl/6152/ps4-plugins-mgr-installer.elf",
+  "Descent": "https://store.brewology.com/dl/6295/Descent-I-II-PS4-v0.07.zip",
+  "DualSense-PS4": "https://store.brewology.com/dl/16592/DualSense-PS4.bin",
+  "KeepAwake": "https://store.brewology.com/dl/19624/keepawake_ps4_v1.5.0.bin",
+  "Fan control": "https://store.brewology.com/dl/6150/fan_control.elf",
+  "Infinitykkj-STORE-PS4": "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg"
 }

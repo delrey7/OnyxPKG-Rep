@@ -2865,5 +2865,18 @@
       "en": "Adjusts the fan threshold; experimental.",
       "es": "Ajusta el umbral del ventilador; experimental."
     }
+  },
+  {
+    "n": "Infinitykkj-STORE-PS4",
+    "c": "Aplicativos",
+    "d": "Homebrew store for jailbroken PS4",
+    "description_source": "GitHub",
+    "u": "https://github.com/infinitykkj/Infinitykkj-STORE-PS4",
+    "pkg": "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg",
+    "versions": [
+      "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg"
+    ],
+    "v": "app",
+    "developer": "infinitykkj"
   }
 ]
