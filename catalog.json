@@ -8,7 +8,12 @@
     "versions": [],
     "image": "https://cdn.simpleicons.org/kick/53FC18",
     "description_source": "Informações fornecidas pelo usuário",
-    "image_source": "Simple Icons — marca Kick; capa ilustrativa, sem afiliação confirmada"
+    "image_source": "Simple Icons — marca Kick; capa ilustrativa, sem afiliação confirmada",
+    "descriptions": {
+      "pt": "Reproduz canais ao vivo, filmes e séries de listas IPTV autorizadas.",
+      "en": "Plays live channels, movies and series from authorized IPTV lists.",
+      "es": "Reproduce canales en directo, películas y series de listas IPTV autorizadas."
+    }
   },
   {
     "n": "FPKGi+",
@@ -20,7 +25,12 @@
       "https://store.brewology.com/dl/28685/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5566/icon-9a4a5e996b32.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia downloads retomáveis e instalação de pacotes homebrew.",
+      "en": "Manages resumable downloads and homebrew package installation.",
+      "es": "Gestiona descargas reanudables e instalación de paquetes homebrew."
+    }
   },
   {
     "n": "Moonlight MP",
@@ -32,7 +42,12 @@
       "https://store.brewology.com/dl/28668/moonlight-mp-ps4_3.42.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5145/icon-919692e0ee60.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transmite jogos do PC com até quatro controles locais.",
+      "en": "Streams PC games with up to four local controllers.",
+      "es": "Transmite juegos del PC con hasta cuatro mandos locales."
+    }
   },
   {
     "n": "ORBIT",
@@ -44,7 +59,12 @@
       "https://store.brewology.com/dl/28655/ORBIT-PS4-1.3.0-TEST.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/7739/icon-5e5bebf7f7f0.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cria servidores no console e permite que amigos entrem por código.",
+      "en": "Hosts servers on the console and lets friends join by code.",
+      "es": "Crea servidores en la consola y permite que amigos entren con un código."
+    }
   },
   {
     "n": "jtplay",
@@ -56,7 +76,12 @@
       "https://store.brewology.com/dl/28243/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/427/icon-723d3b54e0e0.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Organiza e reproduz vídeos, com favoritos e retomada.",
+      "en": "Organizes and plays videos with favorites and resume playback.",
+      "es": "Organiza y reproduce vídeos con favoritos y reanudación."
+    }
   },
   {
     "n": "HYPNOTIC",
@@ -68,7 +93,12 @@
       "https://store.brewology.com/dl/28176/HYPNOTIC-0.84.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5140/icon-82ee0e44ce02.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Exibe visualizações musicais e efeitos MilkDrop.",
+      "en": "Displays music visualizations and MilkDrop effects.",
+      "es": "Muestra visualizaciones musicales y efectos MilkDrop."
+    }
   },
   {
     "n": "RommPS",
@@ -80,7 +110,12 @@
       "https://store.brewology.com/dl/28132/romm-sync-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5594/icon-2b619e4119f7.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Conecta a uma biblioteca de jogos RomM e organiza emuladores.",
+      "en": "Connects to a RomM game library and organizes emulators.",
+      "es": "Conecta con una biblioteca RomM y organiza emuladores."
+    }
   },
   {
     "n": "GMCA (amansingh909)",
@@ -92,7 +127,12 @@
       "https://store.brewology.com/dl/28053/IV0001-GMCA00000_00-GMCA000000003800.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5165/icon-1969279d1f3d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de mídia com reprodução de vídeo e seleção de áudio.",
+      "en": "Media client with video playback and audio selection.",
+      "es": "Cliente multimedia con reproducción de vídeo y selección de audio."
+    }
   },
   {
     "n": "BTAudio4",
@@ -104,7 +144,12 @@
       "https://store.brewology.com/dl/27995/BTAudio4-2.0.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5116/icon-dd4db9dcada5.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Adiciona suporte a áudio Bluetooth em configurações compatíveis.",
+      "en": "Adds Bluetooth audio support on compatible setups.",
+      "es": "Añade audio Bluetooth en configuraciones compatibles."
+    }
   },
   {
     "n": "Playtube",
@@ -116,7 +161,12 @@
       "https://store.brewology.com/dl/27901/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de YouTube com vídeos, lives e legendas.",
+      "en": "YouTube client with videos, live streams and subtitles.",
+      "es": "Cliente de YouTube con vídeos, directos y subtítulos."
+    }
   },
   {
     "n": "Switchfin",
@@ -128,7 +178,12 @@
       "https://store.brewology.com/dl/27896/IV0001-SFIN00000_00-SFIN000000009600.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/389/icon-476f9d5094eb.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Reproduz mídia de Jellyfin e servidores de arquivos compatíveis.",
+      "en": "Plays media from Jellyfin and compatible file servers.",
+      "es": "Reproduce contenido de Jellyfin y servidores de archivos compatibles."
+    }
   },
   {
     "n": "Playfin",
@@ -140,7 +195,12 @@
       "https://store.brewology.com/dl/20484/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-56746fa705a7.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente Jellyfin para vídeos e música.",
+      "en": "Jellyfin client for video and music.",
+      "es": "Cliente Jellyfin para vídeo y música."
+    }
   },
   {
     "n": "GMCA",
@@ -152,7 +212,12 @@
       "https://store.brewology.com/dl/19277/IV0001-GMCA00000_00-GMCA000000003100.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/439/icon-1969279d1f3d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de mídia para Plex, Jellyfin, Emby e Stremio.",
+      "en": "Media client for Plex, Jellyfin, Emby and Stremio.",
+      "es": "Cliente multimedia para Plex, Jellyfin, Emby y Stremio."
+    }
   },
   {
     "n": "PS4 IPTV",
@@ -164,7 +229,12 @@
       "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ea2c5f6e58b1.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Reproduz conteúdo de fontes IPTV compatíveis e autorizadas.",
+      "en": "Plays content from compatible authorized IPTV sources.",
+      "es": "Reproduce contenido de fuentes IPTV compatibles y autorizadas."
+    }
   },
   {
     "n": "PS4 Torrent (angeloINTJ)",
@@ -176,7 +246,12 @@
       "https://store.brewology.com/dl/19617/UP0000-BTRC00001_00-0000000000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5589/icon-fd0819b23980.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente BitTorrent para transferir arquivos.",
+      "en": "BitTorrent client for transferring files.",
+      "es": "Cliente BitTorrent para transferir archivos."
+    }
   },
   {
     "n": "HearBridge",
@@ -189,7 +264,12 @@
       "https://store.brewology.com/dl/18453/HearBridge-PS4-1.2.0-up-to-13.52.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/444/icon-72ca0f39735d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Disponibiliza áudio do console por uma interface de rede.",
+      "en": "Makes console audio available through a network interface.",
+      "es": "Ofrece audio de la consola mediante una interfaz de red."
+    }
   },
   {
     "n": "orbisRPC",
@@ -201,7 +281,12 @@
       "https://store.brewology.com/dl/16376/orbisRPC-setup-1.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/438/icon-9175c8bdf869.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Integra informações de atividade do console em segundo plano.",
+      "en": "Integrates console activity information in the background.",
+      "es": "Integra información de actividad de la consola en segundo plano."
+    }
   },
   {
     "n": "PS4 Ambilight",
@@ -213,7 +298,12 @@
       "https://store.brewology.com/dl/16098/ps4-ambilight-app.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/451/icon-f343bc0a20d3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Sincroniza iluminação WLED com a imagem do console.",
+      "en": "Synchronizes WLED lighting with the console image.",
+      "es": "Sincroniza luces WLED con la imagen de la consola."
+    }
   },
   {
     "n": "Librarian",
@@ -225,7 +315,12 @@
       "https://store.brewology.com/dl/15934/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5036/icon-8bf6e2091a12.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Leitor de documentos baseado em MuPDF.",
+      "en": "Document reader based on MuPDF.",
+      "es": "Lector de documentos basado en MuPDF."
+    }
   },
   {
     "n": "tvhp",
@@ -237,7 +332,12 @@
       "https://store.brewology.com/dl/15811/IV0000-BREW04328_00-TVHP000000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/428/icon-b7a409c3575f.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de TV e gravações do servidor Tvheadend.",
+      "en": "Client for Tvheadend live TV and recordings.",
+      "es": "Cliente de televisión y grabaciones de Tvheadend."
+    }
   },
   {
     "n": "Claude for PS4",
@@ -249,7 +349,12 @@
       "https://store.brewology.com/dl/16442/IV0000-CLDE00001_00-CLAUDEFORPS40000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5105/icon-b6174401db96.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de chat Claude que requer serviço ou ponte compatível.",
+      "en": "Claude chat client requiring a compatible service or bridge.",
+      "es": "Cliente de chat Claude que requiere un servicio o puente compatible."
+    }
   },
   {
     "n": "Chordwave",
@@ -261,7 +366,12 @@
       "https://store.brewology.com/dl/16505/IV0000-CHWV00001_00-CHORDWAVE0000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5130/icon-b394c9011f87.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cria música com acordes, baixo e bateria.",
+      "en": "Creates music with chords, bass and drums.",
+      "es": "Crea música con acordes, bajo y batería."
+    }
   },
   {
     "n": "Jellyfin for PS4",
@@ -273,7 +383,12 @@
       "https://store.brewology.com/dl/14303/IV0000-JFPS40000_00-JELLYFINPS400000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/410/icon-da766eb66e56.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Acessa filmes, séries e músicas de um servidor Jellyfin.",
+      "en": "Accesses movies, series and music from a Jellyfin server.",
+      "es": "Accede a películas, series y música de un servidor Jellyfin."
+    }
   },
   {
     "n": "PS4 Web Audio",
@@ -285,7 +400,12 @@
       "https://store.brewology.com/dl/16458/PS4-Web-Audio.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5114/icon-6f50a783cd70.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transmite áudio do PS4 a navegadores na rede local.",
+      "en": "Streams PS4 audio to browsers on the local network.",
+      "es": "Transmite audio de PS4 a navegadores de la red local."
+    }
   },
   {
     "n": "Moonlight PS4 Pro",
@@ -297,7 +417,12 @@
       "https://store.brewology.com/dl/16595/Moonlight-1.3.13.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5160/icon-af1b83642594.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transmite jogos de um PC compatível ao PS4.",
+      "en": "Streams games from a compatible PC to PS4.",
+      "es": "Transmite juegos de un PC compatible a PS4."
+    }
   },
   {
     "n": "PS4 Torrent",
@@ -309,7 +434,12 @@
       "https://store.brewology.com/dl/11593/IV0000-BREW00088_00-PS4TC00000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/436/icon-5a9ff3526c80.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia downloads BitTorrent em segundo plano.",
+      "en": "Manages background BitTorrent downloads.",
+      "es": "Gestiona descargas BitTorrent en segundo plano."
+    }
   },
   {
     "n": "PS4 AirPlay",
@@ -321,7 +451,12 @@
       "https://store.brewology.com/dl/16563/PS4-AirPlay-1.12-RC13.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5149/icon-24cbff65ac44.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recebe conteúdo e espelhamento por AirPlay.",
+      "en": "Receives content and mirroring via AirPlay.",
+      "es": "Recibe contenido y duplicación de pantalla mediante AirPlay."
+    }
   },
   {
     "n": "Scratch Everywhere",
@@ -333,7 +468,12 @@
       "https://store.brewology.com/dl/11494/scratch-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/435/icon-7d1222eb11f7.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Executa projetos Scratch no console.",
+      "en": "Runs Scratch projects on the console.",
+      "es": "Ejecuta proyectos Scratch en la consola."
+    }
   },
   {
     "n": "SysDVR client",
@@ -345,7 +485,12 @@
       "https://store.brewology.com/dl/5901/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/376/icon-325792744c86.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recebe vídeo de um Nintendo Switch com SysDVR.",
+      "en": "Receives video from a Nintendo Switch running SysDVR.",
+      "es": "Recibe vídeo de Nintendo Switch con SysDVR."
+    }
   },
   {
     "n": "Moonlight (sunian19)",
@@ -357,7 +502,12 @@
       "https://store.brewology.com/dl/16562/Moonlight-1.2.8.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5148/icon-af1b83642594.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de streaming de jogos de PC com Sunshine.",
+      "en": "PC game streaming client for Sunshine.",
+      "es": "Cliente de transmisión de juegos de PC con Sunshine."
+    }
   },
   {
     "n": "Stremio PS4",
@@ -369,7 +519,12 @@
       "https://store.brewology.com/dl/16573/stremio-ps4-1.1.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5156/icon-e1d6fe4e3d60.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Reproduz mídia de fontes Stremio compatíveis.",
+      "en": "Plays media from compatible Stremio sources.",
+      "es": "Reproduce contenido de fuentes Stremio compatibles."
+    }
   },
   {
     "n": "OrbisFox",
@@ -382,7 +537,12 @@
       "https://github.com/Wkrotik/OrbisFox/releases/download/v0.69-alpha/OrbisFox-0.69-alpha-Homebrew.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5175/icon-dac61ebdf567.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto experimental de navegador; consulte a documentação.",
+      "en": "Experimental browser project; consult the documentation.",
+      "es": "Proyecto experimental de navegador; consulta la documentación."
+    }
   },
   {
     "n": "Bluetooth Audio",
@@ -394,7 +554,12 @@
       "https://store.brewology.com/dl/6598/Bluetooth-Audio-2.7.5.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/453/icon-1b0fc2b07008.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Adiciona áudio Bluetooth em firmware específico.",
+      "en": "Adds Bluetooth audio on a specific firmware.",
+      "es": "Añade audio Bluetooth en un firmware específico."
+    }
   },
   {
     "n": "The Screen Mirroring",
@@ -406,7 +571,12 @@
       "https://store.brewology.com/dl/6596/TheScreenMirroring.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/452/icon-c14bb1870e26.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Espelha a tela e áudio do computador.",
+      "en": "Mirrors the computer screen and audio.",
+      "es": "Duplica la pantalla y el audio del ordenador."
+    }
   },
   {
     "n": "SteamLink PS4",
@@ -418,7 +588,12 @@
       "https://store.brewology.com/dl/16560/SteamLinkPs4_1.0.36.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5147/icon-314b2f57990c.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transmite jogos do PC ao console.",
+      "en": "Streams PC games to the console.",
+      "es": "Transmite juegos del PC a la consola."
+    }
   },
   {
     "n": "PShare",
@@ -430,7 +605,12 @@
       "https://store.brewology.com/dl/6130/PShare-PS4-1.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/393/icon-0deda185faac.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Compartilha capturas de tela e clipes do PS4.",
+      "en": "Shares PS4 screenshots and clips.",
+      "es": "Comparte capturas y clips de PS4."
+    }
   },
   {
     "n": "Cyrene Launcher",
@@ -442,7 +622,12 @@
       "https://store.brewology.com/dl/6052/Cyrene-Launcher-01.03.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/385/icon-803c52163b03.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Launcher de Minecraft Java com instâncias e mods.",
+      "en": "Minecraft Java launcher with instances and mods.",
+      "es": "Lanzador de Minecraft Java con instancias y mods."
+    }
   },
   {
     "n": "ALVR PS4",
@@ -454,7 +639,12 @@
       "https://store.brewology.com/dl/16555/ALVR-PS4-v0.12.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5146/icon-d84e2066cd21.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recebe streaming SteamVR no PSVR através de um PC.",
+      "en": "Receives SteamVR streaming on PSVR through a PC.",
+      "es": "Recibe transmisión SteamVR en PSVR mediante un PC."
+    }
   },
   {
     "n": "Stremio (unofficial)",
@@ -466,7 +656,12 @@
       "https://store.brewology.com/dl/6323/Stremio-PS4-v1.03.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/426/icon-19205d6c3f28.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente não oficial para mídia Stremio.",
+      "en": "Unofficial client for Stremio media.",
+      "es": "Cliente no oficial para contenido Stremio."
+    }
   },
   {
     "n": "Stremio Nativo",
@@ -478,7 +673,12 @@
       "https://store.brewology.com/dl/5904/Stremio-PS4-0.5.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/378/icon-19205d6c3f28.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente experimental de Stremio com reprodução ainda em desenvolvimento.",
+      "en": "Experimental Stremio client with playback still in development.",
+      "es": "Cliente experimental de Stremio con reproducción aún en desarrollo."
+    }
   },
   {
     "n": "AI Chat",
@@ -490,7 +690,12 @@
       "https://store.brewology.com/dl/16446/Ai_Chatbot.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5107/icon-9cee15a6e3a1.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de chat para serviços de IA compatíveis.",
+      "en": "Chat client for compatible AI services.",
+      "es": "Cliente de chat para servicios de IA compatibles."
+    }
   },
   {
     "n": "XScreenSaver",
@@ -502,7 +707,12 @@
       "https://store.brewology.com/dl/16569/IV0000-BGEN00072_00-SCREENSAVERPS400.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5153/icon-7ee7c7a41c81.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Exibe protetores de tela animados.",
+      "en": "Displays animated screensavers.",
+      "es": "Muestra salvapantallas animados."
+    }
   },
   {
     "n": "Moonlight",
@@ -514,7 +724,12 @@
       "https://store.brewology.com/dl/6556/Moonlight-1.1.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/449/icon-af1b83642594.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transmite jogos de PC com Sunshine.",
+      "en": "Streams PC games with Sunshine.",
+      "es": "Transmite juegos de PC con Sunshine."
+    }
   },
   {
     "n": "Aether",
@@ -526,7 +741,12 @@
       "https://store.brewology.com/dl/6164/Aether-v0.87.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/402/icon-f5cada71b6b3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Executa modelos GGUF e oferece uma API local de IA.",
+      "en": "Runs GGUF models and provides a local AI API.",
+      "es": "Ejecuta modelos GGUF y ofrece una API local de IA."
+    }
   },
   {
     "n": "wiliwili",
@@ -538,7 +758,12 @@
       "https://store.brewology.com/dl/6496/wiliwili-PS4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/446/icon-7398f658f03a.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente de vídeo da plataforma Bilibili.",
+      "en": "Video client for the Bilibili platform.",
+      "es": "Cliente de vídeo de la plataforma Bilibili."
+    }
   },
   {
     "n": "PS4 Store",
@@ -551,7 +776,12 @@
       "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2.pkg"
     ],
     "image": "https://store.brewology.com/v2/static/default-icon-square.jpg",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Catálogo, download e instalação de homebrews.",
+      "en": "Homebrew catalog, downloader and installer.",
+      "es": "Catálogo, descarga e instalación de homebrew."
+    }
   },
   {
     "n": "Dolby TrueHD decoder",
@@ -563,7 +793,12 @@
       "https://store.brewology.com/dl/16570/IV0000-BREW03085_00-DOLBYTRUEHDDEC00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5154/icon-16b750748345.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Decodifica áudio Dolby TrueHD para PCM.",
+      "en": "Decodes Dolby TrueHD audio to PCM.",
+      "es": "Decodifica audio Dolby TrueHD a PCM."
+    }
   },
   {
     "n": "Consolepedia 3D",
@@ -575,7 +810,12 @@
       "https://store.brewology.com/dl/6467/Consolepedia3D_0.32-PS4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/441/icon-1184e012d598.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Enciclopédia de consoles com modelos 3D e história.",
+      "en": "Console encyclopedia with 3D models and history.",
+      "es": "Enciclopedia de consolas con modelos 3D e historia."
+    }
   },
   {
     "n": "SuperTuxKart",
@@ -587,7 +827,12 @@
       "https://store.brewology.com/dl/27863/SuperTuxKart-PS4-v0.11.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5595/icon-2117ce621544.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Jogo de corrida de kart de código aberto.",
+      "en": "Open-source kart racing game.",
+      "es": "Juego de carreras de karts de código abierto."
+    }
   },
   {
     "n": "Yamagi Quake II",
@@ -599,7 +844,12 @@
       "https://store.brewology.com/dl/18119/IV0000-YQII00001_00-YAMAGIQUAKEII000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5424/icon-9db9bea2a0f6.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port de Quake II; pode exigir dados originais.",
+      "en": "Quake II port; may require original game data.",
+      "es": "Port de Quake II; puede requerir datos originales."
+    }
   },
   {
     "n": "Ao Oni",
@@ -611,7 +861,12 @@
       "https://store.brewology.com/dl/15785/IV0000-AONI00001_00-AOONIPS4PORT0000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5029/icon-89a64a15a574.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Jogo de terror e enigmas em uma mansão.",
+      "en": "Horror puzzle game set in a mansion.",
+      "es": "Juego de terror y acertijos en una mansión."
+    }
   },
   {
     "n": "PsyDoom",
@@ -623,7 +878,12 @@
       "https://store.brewology.com/dl/16628/PsyDoom-PS4-0.02.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5169/icon-5f0085bfa529.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port do clássico Doom.",
+      "en": "Port of classic Doom.",
+      "es": "Port del clásico Doom."
+    }
   },
   {
     "n": "Serious Sam RADV",
@@ -636,7 +896,12 @@
       "https://store.brewology.com/dl/16514/IV0000-SSAM00002_00-SERIOUSSAMTSE001.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5135/icon-cc6a52cc8cb0.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port de Serious Sam Classic com renderização RADV.",
+      "en": "Serious Sam Classic port with RADV rendering.",
+      "es": "Port de Serious Sam Classic con renderizado RADV."
+    }
   },
   {
     "n": "Serious Sam",
@@ -649,7 +914,12 @@
       "https://store.brewology.com/dl/16523/SeriousSam-TSE-PS4-Alpha-0.02-external.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5138/icon-cc6a52cc8cb0.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port experimental do jogo de tiro Serious Sam.",
+      "en": "Experimental port of the shooter Serious Sam.",
+      "es": "Port experimental del juego de disparos Serious Sam."
+    }
   },
   {
     "n": "Doom 3",
@@ -661,7 +931,12 @@
       "https://store.brewology.com/dl/16492/Doom3-PS4-Playable-Alpha-0.18.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5120/icon-869022221a9d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port do jogo de tiro e terror Doom 3.",
+      "en": "Port of the horror shooter Doom 3.",
+      "es": "Port del juego de disparos y terror Doom 3."
+    }
   },
   {
     "n": "Clone Hero PS4",
@@ -673,7 +948,12 @@
       "https://store.brewology.com/dl/18134/hero_v1.63.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5425/icon-c2dd18348b05.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Jogo musical de ritmo com músicas compatíveis.",
+      "en": "Rhythm game using compatible song files.",
+      "es": "Juego de ritmo con archivos de canciones compatibles."
+    }
   },
   {
     "n": "Ao Oni (KSOFCCS)",
@@ -688,7 +968,12 @@
       "https://store.brewology.com/dl/16518/AoOni-PS4-v1.0-Portuguese.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5136/icon-98836b8215ab.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port alternativo do jogo de terror Ao Oni.",
+      "en": "Alternative port of the horror game Ao Oni.",
+      "es": "Port alternativo del juego de terror Ao Oni."
+    }
   },
   {
     "n": "MundoCraft",
@@ -700,7 +985,12 @@
       "https://store.brewology.com/dl/6132/MundoCraft-PS4-v0.3.20-beta1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/395/icon-4f84ca212958.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Cliente para servidores Mineclonia compatíveis.",
+      "en": "Client for compatible Mineclonia servers.",
+      "es": "Cliente para servidores Mineclonia compatibles."
+    }
   },
   {
     "n": "Aliens versus Predator",
@@ -712,7 +1002,12 @@
       "https://store.brewology.com/dl/6294/AvP-PS4-v0.4.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/419/icon-300a2bac972d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port do jogo de tiro; requer dados originais.",
+      "en": "Shooter port requiring original game data.",
+      "es": "Port del juego de disparos que requiere datos originales."
+    }
   },
   {
     "n": "Fallout 2 CE",
@@ -724,7 +1019,12 @@
       "https://store.brewology.com/dl/6544/IV0001-FALL20002_00-FALL200020100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/448/icon-23689f4c07b1.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port do RPG Fallout 2; requer dados do jogo.",
+      "en": "Fallout 2 RPG port requiring game data.",
+      "es": "Port del RPG Fallout 2 que requiere datos del juego."
+    }
   },
   {
     "n": "LÖVE for PS4",
@@ -736,7 +1036,12 @@
       "https://store.brewology.com/dl/16457/love-ps4-0.9.3.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5113/icon-501eacd3da8d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Motor para executar jogos 2D em Lua.",
+      "en": "Engine for running 2D Lua games.",
+      "es": "Motor para ejecutar juegos 2D en Lua."
+    }
   },
   {
     "n": "ioquake3",
@@ -752,7 +1057,12 @@
       "https://store.brewology.com/dl/6241/IV0000-QUAK03004_00-IOQ3PS4PORT00000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/415/icon-4a9b2656e04d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Port do motor Quake III Arena.",
+      "en": "Port of the Quake III Arena engine.",
+      "es": "Port del motor Quake III Arena."
+    }
   },
   {
     "n": "PodexDOOM",
@@ -764,7 +1074,12 @@
       "https://store.brewology.com/dl/16572/PodexDOOM.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5155/icon-4c805c4dc338.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Motor de Doom com fases e mecânicas clássicas.",
+      "en": "Doom engine with classic levels and mechanics.",
+      "es": "Motor de Doom con niveles y mecánicas clásicas."
+    }
   },
   {
     "n": "Freedoom",
@@ -777,7 +1092,12 @@
       "https://store.brewology.com/dl/16510/IV0000-BGEN00042_00-FREEDOOM00000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5134/icon-502638dfd851.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recursos e fases livres para motores Doom.",
+      "en": "Free assets and levels for Doom engines.",
+      "es": "Recursos y niveles libres para motores Doom."
+    }
   },
   {
     "n": "2048",
@@ -789,7 +1109,12 @@
       "https://store.brewology.com/dl/16495/IV0000-SKID02048_00-GAME204800000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5122/icon-1210c64d5486.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Quebra-cabeça numérico de combinar peças.",
+      "en": "Number puzzle based on merging tiles.",
+      "es": "Rompecabezas numérico de combinar fichas."
+    }
   },
   {
     "n": "DevilutionX",
@@ -801,7 +1126,12 @@
       "https://store.brewology.com/dl/6064/devilutionx-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/388/icon-ba7d67c25575.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Motor de Diablo que requer dados compatíveis.",
+      "en": "Diablo engine requiring compatible game data.",
+      "es": "Motor de Diablo que requiere datos compatibles."
+    }
   },
   {
     "n": "Relic Hunters Zero",
@@ -813,7 +1143,12 @@
       "https://github.com/MDashK/Relic-Hunters-Zero-PS4/releases/download/v1.0.0/IV0000-RHZR00001_00-RELICHUNTERSZER0-A0100-V0100.pkg"
     ],
     "image": "https://store.brewology.com/v2/static/default-icon-square.jpg",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Jogo de ação com visão superior.",
+      "en": "Top-down action game.",
+      "es": "Juego de acción con vista cenital."
+    }
   },
   {
     "n": "DolphinPS4",
@@ -825,7 +1160,12 @@
       "https://store.brewology.com/dl/28494/DolphinPS4-v04.20.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/405/icon-dcb227012323.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de GameCube e Wii.",
+      "en": "GameCube and Wii emulator.",
+      "es": "Emulador de GameCube y Wii."
+    }
   },
   {
     "n": "Orbis Eden",
@@ -837,7 +1177,12 @@
       "https://store.brewology.com/dl/28334/IV0000-EDPS00001_00-EDENPS4000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/418/icon-cfc0298b2c0c.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto experimental de emulação de Nintendo Switch.",
+      "en": "Experimental Nintendo Switch emulation project.",
+      "es": "Proyecto experimental de emulación de Nintendo Switch."
+    }
   },
   {
     "n": "EmuSuNi",
@@ -849,7 +1194,12 @@
       "https://store.brewology.com/dl/28014/EmuSuNi-v00.25.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/375/icon-60b085347b66.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de múltiplos consoles clássicos.",
+      "en": "Multi-system classic console emulator.",
+      "es": "Emulador de varias consolas clásicas."
+    }
   },
   {
     "n": "DuckStation",
@@ -861,7 +1211,12 @@
       "https://store.brewology.com/dl/27918/DuckStation-v00.05.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5110/icon-fe77ca45b7d5.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de PlayStation original.",
+      "en": "Original PlayStation emulator.",
+      "es": "Emulador de la PlayStation original."
+    }
   },
   {
     "n": "orbis-win",
@@ -873,7 +1228,12 @@
       "https://store.brewology.com/dl/20549/IV0000-GLDS10043_00-GLDS100430000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5139/icon-682816a0278f.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto para executar jogos Windows preparados em um PC.",
+      "en": "Project for running Windows games prepared on a PC.",
+      "es": "Proyecto para ejecutar juegos de Windows preparados en un PC."
+    }
   },
   {
     "n": "GB-JIT",
@@ -885,7 +1245,12 @@
       "https://store.brewology.com/dl/19618/PS4-GB-JIT-v01.06.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5590/icon-4732380f44ff.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de Game Boy com recompilação JIT.",
+      "en": "Game Boy emulator with JIT recompilation.",
+      "es": "Emulador de Game Boy con recompilación JIT."
+    }
   },
   {
     "n": "NPS64",
@@ -897,7 +1262,12 @@
       "https://store.brewology.com/dl/18472/NPS64-by-lTunix-00.75.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5168/icon-c7c6c330032c.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de Nintendo 64 com estados de salvamento.",
+      "en": "Nintendo 64 emulator with save states.",
+      "es": "Emulador de Nintendo 64 con estados de guardado."
+    }
   },
   {
     "n": "PCPS4",
@@ -909,7 +1279,12 @@
       "https://store.brewology.com/dl/16637/PCPS4-v0.1.0-alpha.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5173/icon-a1a2927d47ff.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto para executar jogos de PC compatíveis.",
+      "en": "Project for running compatible PC games.",
+      "es": "Proyecto para ejecutar juegos de PC compatibles."
+    }
   },
   {
     "n": "PPSSPP",
@@ -921,7 +1296,12 @@
       "https://store.brewology.com/dl/16632/IV0000-PPSS00001_00-PPSSPPHOMEBREW00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5171/icon-a5fdedb1a312.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de PlayStation Portable.",
+      "en": "PlayStation Portable emulator.",
+      "es": "Emulador de PlayStation Portable."
+    }
   },
   {
     "n": "Flycast",
@@ -933,7 +1313,12 @@
       "https://store.brewology.com/dl/16493/IV0000-FLYH00001_00-FLYCAST000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5121/icon-a15928d4b0f3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de Dreamcast e sistemas arcade compatíveis.",
+      "en": "Dreamcast and compatible arcade system emulator.",
+      "es": "Emulador de Dreamcast y sistemas arcade compatibles."
+    }
   },
   {
     "n": "Harissa64",
@@ -945,7 +1330,12 @@
       "https://store.brewology.com/dl/16500/Harissa64-PS4-0.3.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5126/icon-83dec110e9fe.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de Nintendo 64 com ajustes gráficos.",
+      "en": "Nintendo 64 emulator with graphics settings.",
+      "es": "Emulador de Nintendo 64 con ajustes gráficos."
+    }
   },
   {
     "n": "ScummVM",
@@ -957,7 +1347,12 @@
       "https://store.brewology.com/dl/16502/ScummVM-PS4-2026.4.0-RC2.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5128/icon-0884325ed98e.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Executa jogos clássicos de aventura compatíveis.",
+      "en": "Runs compatible classic adventure games.",
+      "es": "Ejecuta juegos clásicos de aventura compatibles."
+    }
   },
   {
     "n": "NP2kai",
@@ -969,7 +1364,12 @@
       "https://store.brewology.com/dl/11585/IV0000-BREW00984_00-NP2KAIBOOTSTRAP0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/391/icon-b1202b22bd20.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador NEC PC-98.",
+      "en": "NEC PC-98 emulator.",
+      "es": "Emulador NEC PC-98."
+    }
   },
   {
     "n": "M33",
@@ -981,7 +1381,12 @@
       "https://store.brewology.com/dl/11582/M33-v1.19.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/407/icon-da5372d7156f.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador com estados de salvamento e retrocesso.",
+      "en": "Emulator with save states and rewind.",
+      "es": "Emulador con estados de guardado y rebobinado."
+    }
   },
   {
     "n": "PicoPlay",
@@ -993,7 +1398,12 @@
       "https://store.brewology.com/dl/11524/picoplay-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/379/icon-74d2f773df81.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Executa cartuchos e jogos da comunidade PICO-8.",
+      "en": "Runs PICO-8 cartridges and community games.",
+      "es": "Ejecuta cartuchos y juegos de la comunidad PICO-8."
+    }
   },
   {
     "n": "HENkaku",
@@ -1005,7 +1415,12 @@
       "https://store.brewology.com/dl/7640/HENkaku-v01.17.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/406/icon-77e28a04c190.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto de emulação de PlayStation Vita.",
+      "en": "PlayStation Vita emulation project.",
+      "es": "Proyecto de emulación de PlayStation Vita."
+    }
   },
   {
     "n": "RPCS3 Port for PS4",
@@ -1017,7 +1432,12 @@
       "https://store.brewology.com/dl/16635/RPCS3.PORT.FOR.PS4.v0.40.by.Roberix.Studio.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5172/icon-e06573ed6b54.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto experimental de emulação de PS3.",
+      "en": "Experimental PS3 emulation project.",
+      "es": "Proyecto experimental de emulación de PS3."
+    }
   },
   {
     "n": "SAMPSP4",
@@ -1029,7 +1449,12 @@
       "https://store.brewology.com/dl/6162/SAMPSP4-v1.9.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/401/icon-ecb73b9b1b32.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Organiza e recebe jogos via Wi-Fi para uso no emulador.",
+      "en": "Organizes and receives games over Wi-Fi for emulator use.",
+      "es": "Organiza y recibe juegos por Wi-Fi para el emulador."
+    }
   },
   {
     "n": "ALLESIU",
@@ -1041,7 +1466,12 @@
       "https://store.brewology.com/dl/6476/ALLESIU-1.5.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/443/icon-4b09fe591a3b.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Localiza e organiza jogos de sistemas clássicos em USB.",
+      "en": "Finds and organizes classic system games on USB.",
+      "es": "Localiza y organiza juegos de sistemas clásicos en USB."
+    }
   },
   {
     "n": "Resonance",
@@ -1053,7 +1483,12 @@
       "https://store.brewology.com/dl/6210/Resonance-v01.41.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/408/icon-d90afda33593.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de Dreamcast com estados de salvamento.",
+      "en": "Dreamcast emulator with save states.",
+      "es": "Emulador de Dreamcast con estados de guardado."
+    }
   },
   {
     "n": "Crema",
@@ -1065,7 +1500,12 @@
       "https://store.brewology.com/dl/6169/Crema-v03.30.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/404/icon-a52d3b413e7b.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto de emulação de Wii U.",
+      "en": "Wii U emulation project.",
+      "es": "Proyecto de emulación de Wii U."
+    }
   },
   {
     "n": "Eden4",
@@ -1077,7 +1517,12 @@
       "https://store.brewology.com/dl/16565/Eden4-01.00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5150/icon-a8d331be39ae.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto experimental de emulação de Nintendo Switch.",
+      "en": "Experimental Nintendo Switch emulation project.",
+      "es": "Proyecto experimental de emulación de Nintendo Switch."
+    }
   },
   {
     "n": "PS4SX2",
@@ -1089,7 +1534,12 @@
       "https://store.brewology.com/dl/16504/IV0000-PCSX20007_00-PS4SX2EMU0000001.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5129/icon-ecb1bd1e3b40.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de PlayStation 2.",
+      "en": "PlayStation 2 emulator.",
+      "es": "Emulador de PlayStation 2."
+    }
   },
   {
     "n": "R2RETRO",
@@ -1102,7 +1552,12 @@
       "https://github.com/R2two/R2RETRO/releases/download/v0.5.13/R2RETRO-v0.5.13-installer-fix.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/430/icon-6203db196e99.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de N64, Game Boy, NES e SNES.",
+      "en": "Emulator for N64, Game Boy, NES and SNES.",
+      "es": "Emulador de N64, Game Boy, NES y SNES."
+    }
   },
   {
     "n": "NX on Orbis",
@@ -1114,7 +1569,12 @@
       "https://store.brewology.com/dl/5894/nx-on-orbis-v0.1.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/374/icon-5755a68beebf.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Experimento de emulação interrompido; não executa jogos Switch de forma utilizável.",
+      "en": "Discontinued emulation experiment; not a usable way to play Switch games.",
+      "es": "Experimento de emulación discontinuado; no permite jugar títulos de Switch de forma utilizable."
+    }
   },
   {
     "n": "openMSX",
@@ -1126,7 +1586,12 @@
       "https://store.brewology.com/dl/6131/IV0000-BGEN00073_00-OPENMSXPS4000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/394/icon-5488f5912654.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de computadores MSX.",
+      "en": "MSX computer emulator.",
+      "es": "Emulador de ordenadores MSX."
+    }
   },
   {
     "n": "pEMU",
@@ -1142,7 +1607,12 @@
       "https://store.brewology.com/dl/5936/IV0001-PSNE00001_00-PSNE000017020000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/382/icon-c4b39f40a2a7.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Emulador de sistemas clássicos com temas personalizáveis.",
+      "en": "Classic system emulator with customizable themes.",
+      "es": "Emulador de sistemas clásicos con temas personalizables."
+    }
   },
   {
     "n": "PS4-P8",
@@ -1154,7 +1624,12 @@
       "https://store.brewology.com/dl/16579/ps4-p8.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5158/icon-1beefad7407e.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Executa cartuchos virtuais PICO-8.",
+      "en": "Runs virtual PICO-8 cartridges.",
+      "es": "Ejecuta cartuchos virtuales PICO-8."
+    }
   },
   {
     "n": "YT AdBlock + SponsorBlock Installer",
@@ -1166,7 +1641,12 @@
       "https://store.brewology.com/dl/28519/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5118/icon-27a5fcbb3a22.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Instala plugin de bloqueio de anúncios e segmentos patrocinados no YouTube compatível.",
+      "en": "Installs an ad and sponsor segment blocking plugin for compatible YouTube versions.",
+      "es": "Instala un complemento de bloqueo de anuncios y segmentos patrocinados en YouTube compatible."
+    }
   },
   {
     "n": "Plugins Manager",
@@ -1178,7 +1658,12 @@
       "https://store.brewology.com/dl/28375/plugins.manager.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5131/icon-2b88c7e2e072.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia plugins GoldHEN por jogo.",
+      "en": "Manages GoldHEN plugins per game.",
+      "es": "Gestiona plugins de GoldHEN por juego."
+    }
   },
   {
     "n": "ezRemote Client",
@@ -1190,7 +1675,12 @@
       "https://store.brewology.com/dl/28047/ezremote_client.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/383/icon-df543f0f349a.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Transfere arquivos entre o PS4 e servidores remotos.",
+      "en": "Transfers files between PS4 and remote servers.",
+      "es": "Transfiere archivos entre PS4 y servidores remotos."
+    }
   },
   {
     "n": "PS MTP Explorer",
@@ -1202,7 +1692,12 @@
       "https://github.com/nueex/ps-mtp-explorer/releases/download/v3.0/PS-MTP-Explorer-3.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/421/icon-55a577d1e76f.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia arquivos de celulares e unidades conectadas.",
+      "en": "Manages files on phones and connected drives.",
+      "es": "Gestiona archivos de móviles y unidades conectadas."
+    }
   },
   {
     "n": "Remote Package Installer NextGen",
@@ -1214,7 +1709,12 @@
       "https://store.brewology.com/dl/19282/RemotePkgInstallerNextGen-0.0.10.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/373/icon-e0096d47731a.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Instala pacotes pela rede e gerencia transferências.",
+      "en": "Installs packages over the network and manages transfers.",
+      "es": "Instala paquetes por red y gestiona transferencias."
+    }
   },
   {
     "n": "OrbisKit",
@@ -1226,7 +1726,12 @@
       "https://store.brewology.com/dl/18508/OrbisKit-v1.04.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5167/icon-7b1d57aa4571.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Organiza payloads e aplicativos instalados.",
+      "en": "Organizes payloads and installed applications.",
+      "es": "Organiza payloads y aplicaciones instaladas."
+    }
   },
   {
     "n": "PS4Upload Direkt",
@@ -1239,7 +1744,12 @@
       "https://store.brewology.com/dl/19619/PS4Upload-Direkt-BREW00090.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5591/icon-592985617935.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Envia arquivos ao PS4 pela rede local.",
+      "en": "Uploads files to PS4 over the local network.",
+      "es": "Envía archivos a PS4 por la red local."
+    }
   },
   {
     "n": "PS4 Save Signer",
@@ -1252,7 +1762,12 @@
       "https://store.brewology.com/dl/28191/ps4-save-signer-build_0420aaa2.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5161/icon-c447df9173d0.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Assina novamente saves de jogos compatíveis.",
+      "en": "Resigns compatible game saves.",
+      "es": "Vuelve a firmar partidas guardadas compatibles."
+    }
   },
   {
     "n": "PCManFM-PS4",
@@ -1264,7 +1779,12 @@
       "https://store.brewology.com/dl/16639/PCManFM-PS4-v01.16.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5174/icon-5d0f834cafd7.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerenciador de arquivos do console.",
+      "en": "Console file manager.",
+      "es": "Gestor de archivos de la consola."
+    }
   },
   {
     "n": "Game Language",
@@ -1276,7 +1796,12 @@
       "https://store.brewology.com/dl/16449/GameLanguage-v01.00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5109/icon-71bd27896a5f.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Seleciona idiomas disponíveis em jogos compatíveis.",
+      "en": "Selects available languages in compatible games.",
+      "es": "Selecciona idiomas disponibles en juegos compatibles."
+    }
   },
   {
     "n": "P2PS",
@@ -1288,7 +1813,12 @@
       "https://store.brewology.com/dl/16519/p2f-ps4-v1.03.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5137/icon-174eea0ff88b.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Ferramenta de integração com servidor configurável.",
+      "en": "Tool for integration with a configurable server.",
+      "es": "Herramienta de integración con un servidor configurable."
+    }
   },
   {
     "n": "OneFamily",
@@ -1300,7 +1830,12 @@
       "https://store.brewology.com/dl/14284/onefamily_companion.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/447/icon-e2ef3f05d4b8.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia um serviço de segundo plano do console.",
+      "en": "Manages a console background service.",
+      "es": "Gestiona un servicio en segundo plano de la consola."
+    }
   },
   {
     "n": "VCFG",
@@ -1312,7 +1847,12 @@
       "https://store.brewology.com/dl/11487/VCFG_v2.36.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/450/icon-85961e211130.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Configura plugins para jogos compatíveis.",
+      "en": "Configures plugins for compatible games.",
+      "es": "Configura plugins para juegos compatibles."
+    }
   },
   {
     "n": "Control4Free",
@@ -1324,7 +1864,12 @@
       "https://store.brewology.com/dl/6271/Control4Free-1.3.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/417/icon-8200e315a0bd.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Adiciona controles DualShock 4 virtuais.",
+      "en": "Adds virtual DualShock 4 controllers.",
+      "es": "Añade mandos DualShock 4 virtuales."
+    }
   },
   {
     "n": "PS4 HDD Tools",
@@ -1336,7 +1881,12 @@
       "https://store.brewology.com/dl/16454/IV0000-BREW00089_00-PS4HDDTOOLS00000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5112/icon-d2af0499ee38.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Analisa o disco rígido e a velocidade de leitura.",
+      "en": "Scans the hard drive and read speeds.",
+      "es": "Analiza el disco duro y la velocidad de lectura."
+    }
   },
   {
     "n": "Apollo Save Tool",
@@ -1348,7 +1898,12 @@
       "https://store.brewology.com/dl/5906/IV0000-APOL00004_00-APOLLO0000000PS4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/380/icon-ddbd9b0b9724.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia saves e cartões de memória virtuais.",
+      "en": "Manages saves and virtual memory cards.",
+      "es": "Gestiona partidas guardadas y tarjetas de memoria virtuales."
+    }
   },
   {
     "n": "TurboDL",
@@ -1360,7 +1915,12 @@
       "https://store.brewology.com/dl/16578/TurboDL-1.0.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5157/icon-3287509db615.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerenciador de downloads paralelos e retomáveis.",
+      "en": "Parallel and resumable download manager.",
+      "es": "Gestor de descargas paralelas y reanudables."
+    }
   },
   {
     "n": "PS4 Cloud Save",
@@ -1372,7 +1932,12 @@
       "https://store.brewology.com/dl/16533/PS4-Cloud-Save-by-Znichka-v1.0.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5141/icon-1835cad40530.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Realiza backup e restauração de saves.",
+      "en": "Backs up and restores game saves.",
+      "es": "Realiza copias y restaura partidas guardadas."
+    }
   },
   {
     "n": "h1pNoise",
@@ -1384,7 +1949,12 @@
       "https://store.brewology.com/dl/16447/h1pNoise-1.0.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5108/icon-94c437f07df3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia downloads por links e serviços compatíveis.",
+      "en": "Manages downloads from links and compatible services.",
+      "es": "Gestiona descargas mediante enlaces y servicios compatibles."
+    }
   },
   {
     "n": "SimpleFTP",
@@ -1396,7 +1966,12 @@
       "https://store.brewology.com/dl/16566/SFTP.SimpleFTP.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5151/icon-45a1dd8f814d.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Servidor FTP para transferência de arquivos.",
+      "en": "FTP server for file transfers.",
+      "es": "Servidor FTP para transferir archivos."
+    }
   },
   {
     "n": "STORM",
@@ -1408,7 +1983,12 @@
       "https://store.brewology.com/dl/6352/STORM_PS4_PKG_INSTALLER_1.60.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/432/icon-c175327fc169.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recebe pacotes pela rede e gerencia downloads em segundo plano.",
+      "en": "Receives packages over the network and manages background downloads.",
+      "es": "Recibe paquetes por red y gestiona descargas en segundo plano."
+    }
   },
   {
     "n": "ProCon",
@@ -1420,7 +2000,12 @@
       "https://store.brewology.com/dl/6218/ProCon-0.3-hotfix.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/409/icon-7027988fbbba.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Permite utilizar teclado e mouse como controles compatíveis.",
+      "en": "Enables keyboard and mouse as compatible controls.",
+      "es": "Permite usar teclado y ratón como controles compatibles."
+    }
   },
   {
     "n": "GoldHEN plugin manager",
@@ -1432,7 +2017,12 @@
       "https://store.brewology.com/dl/6127/goldhen-plugin-manager-v1.1.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/392/icon-91ab584f9cef.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Gerencia plugins globais e por jogo.",
+      "en": "Manages global and per-game plugins.",
+      "es": "Gestiona plugins globales y por juego."
+    }
   },
   {
     "n": "Dropbear SSH",
@@ -1444,7 +2034,12 @@
       "https://store.brewology.com/dl/6359/IV0000-BREW00010_00-DROPBEARSSH00000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/433/icon-d67e2298a205.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Servidor SSH experimental para acesso remoto.",
+      "en": "Experimental SSH server for remote access.",
+      "es": "Servidor SSH experimental para acceso remoto."
+    }
   },
   {
     "n": "PS4 Home Editor",
@@ -1456,7 +2051,12 @@
       "https://store.brewology.com/dl/16618/PS4_Home_Editor.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5166/icon-a0c5690d7250.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Personaliza ícones, nomes e organização da tela inicial.",
+      "en": "Customizes home screen icons, names and layout.",
+      "es": "Personaliza iconos, nombres y organización de la pantalla de inicio."
+    }
   },
   {
     "n": "Sponsorblock Installer",
@@ -1468,7 +2068,12 @@
       "https://store.brewology.com/dl/16508/IV0000-YTSB42069_00-SPONSORBLK000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5133/icon-e648e225542e.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Instala integração SponsorBlock para YouTube compatível.",
+      "en": "Installs SponsorBlock integration for compatible YouTube versions.",
+      "es": "Instala la integración SponsorBlock para YouTube compatible."
+    }
   },
   {
     "n": "MicroPython",
@@ -1480,7 +2085,12 @@
       "https://store.brewology.com/dl/16496/IV0000-BREW00053_00-MICROPYTHON00000.pkg"
     ],
     "image": "https://store.brewology.com/v2/static/default-icon-square.jpg",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Ambiente experimental para executar scripts MicroPython.",
+      "en": "Experimental environment for running MicroPython scripts.",
+      "es": "Entorno experimental para ejecutar scripts MicroPython."
+    }
   },
   {
     "n": "PS4Load",
@@ -1492,7 +2102,12 @@
       "https://store.brewology.com/dl/5928/IV0000-LOAD00044_00-SDL2GLES20000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/381/icon-df2c7373cec3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Recebe e executa aplicativos homebrew enviados de um PC.",
+      "en": "Receives and runs homebrew applications sent from a PC.",
+      "es": "Recibe y ejecuta aplicaciones homebrew enviadas desde un PC."
+    }
   },
   {
     "n": "Payload Guest",
@@ -1504,7 +2119,12 @@
       "https://store.brewology.com/dl/5883/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/371/icon-8bb67276af1b.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Organiza e carrega payloads locais compatíveis.",
+      "en": "Organizes and loads compatible local payloads.",
+      "es": "Organiza y carga payloads locales compatibles."
+    }
   },
   {
     "n": "Remote Package Installer",
@@ -1516,7 +2136,12 @@
       "https://store.brewology.com/dl/5903/IV0000-KPBR01111_00-AAAAAAAAAAAAAAAA.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/377/icon-9a804631d6f3.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Instala pacotes PKG pela rede.",
+      "en": "Installs PKG packages over the network.",
+      "es": "Instala paquetes PKG por red."
+    }
   },
   {
     "n": "Internal PKG Installer",
@@ -1528,7 +2153,12 @@
       "https://store.brewology.com/dl/16459/IV0000-BREW00050_00-IPI0000000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5115/icon-dc735fe302ab.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Instala pacotes PKG locais.",
+      "en": "Installs local PKG packages.",
+      "es": "Instala paquetes PKG locales."
+    }
   },
   {
     "n": "PS4 Vibe",
@@ -1540,7 +2170,12 @@
       "https://store.brewology.com/dl/5886/IV0000-AZIF00001_00-PS4VIBE000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/372/icon-443a7c9f6fc9.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Projeto homebrew; finalidade não confirmada na descrição disponível.",
+      "en": "Homebrew project; purpose not confirmed in the available description.",
+      "es": "Proyecto homebrew; finalidad no confirmada en la descripción disponible."
+    }
   },
   {
     "n": "OrbisFTP",
@@ -1552,7 +2187,12 @@
       "https://store.brewology.com/dl/6321/IV0000-OFTP00000_00-FTPINSTALLR00000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/424/icon-6fa744d98601.png",
-    "description_source": "Brewology"
+    "description_source": "Brewology",
+    "descriptions": {
+      "pt": "Servidor FTP de transferência de arquivos.",
+      "en": "FTP file transfer server.",
+      "es": "Servidor FTP de transferencia de archivos."
+    }
   },
   {
     "n": "apollo-ps4",
@@ -1567,7 +2207,12 @@
     "v": "v2.4.0",
     "developer": "bucanero",
     "image": "https://raw.githubusercontent.com/bucanero/apollo-ps4/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Gerencia saves de jogos no PS4.",
+      "en": "Manages PS4 game saves.",
+      "es": "Gestiona partidas guardadas de PS4."
+    }
   },
   {
     "n": "PS4_Tools",
@@ -1580,7 +2225,12 @@
       "https://github.com/xXxTheDarkprogramerxXx/PS4_Tools/releases/download/HB_V1.33/ED1633-XDPX20004_00-0000000000000000-A0100-V0133.pkg"
     ],
     "v": "HB_V1.33",
-    "developer": "xXxTheDarkprogramerxXx"
+    "developer": "xXxTheDarkprogramerxXx",
+    "descriptions": {
+      "pt": "Biblioteca de ferramentas PS4 em C#.",
+      "en": "PS4 tools library written in C#.",
+      "es": "Biblioteca de herramientas PS4 en C#."
+    }
   },
   {
     "n": "SSPI",
@@ -1593,7 +2243,12 @@
       "https://github.com/Xyhlo/SSPI/releases/download/v5.11.7/sspi5.11.7.pkg"
     ],
     "v": "v5.11.7",
-    "developer": "Xyhlo"
+    "developer": "Xyhlo",
+    "descriptions": {
+      "pt": "Busca, baixa, extrai e instala pacotes compatíveis.",
+      "en": "Searches, downloads, extracts and installs compatible packages.",
+      "es": "Busca, descarga, extrae e instala paquetes compatibles."
+    }
   },
   {
     "n": "null-store-ps4",
@@ -1608,7 +2263,12 @@
     "v": "v1.1.0",
     "developer": "lastrowcritic",
     "image": "https://raw.githubusercontent.com/lastrowcritic/null-store-ps4/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Catálogo homebrew e gerenciador de downloads BitTorrent.",
+      "en": "Homebrew catalog and BitTorrent download manager.",
+      "es": "Catálogo homebrew y gestor de descargas BitTorrent."
+    }
   },
   {
     "n": "ps4-plugins-manager",
@@ -1621,7 +2281,12 @@
       "https://github.com/aidam1980/ps4-plugins-manager/releases/download/2.00/plugins.manager.pkg"
     ],
     "v": "2.00",
-    "developer": "aidam1980"
+    "developer": "aidam1980",
+    "descriptions": {
+      "pt": "Gerencia plugins e configurações por jogo.",
+      "en": "Manages plugins and per-game settings.",
+      "es": "Gestiona plugins y configuraciones por juego."
+    }
   },
   {
     "n": "orbit-store-ps4",
@@ -1634,7 +2299,12 @@
       "https://github.com/saawant12/orbit-store-ps4/releases/download/v0.2.0/orbit_store_ps4.pkg"
     ],
     "v": "v0.2.0",
-    "developer": "saawant12"
+    "developer": "saawant12",
+    "descriptions": {
+      "pt": "Gerenciador de downloads com controle pelo celular.",
+      "en": "Download manager with mobile controls.",
+      "es": "Gestor de descargas con controles desde el móvil."
+    }
   },
   {
     "n": "PS4-IPTV",
@@ -1647,7 +2317,12 @@
       "https://github.com/realityofai32-stack/PS4-IPTV/releases/download/v0.5.0/IV0001-IPTV00002_00-IPTV000020002000.pkg"
     ],
     "v": "v0.5.0",
-    "developer": "realityofai32-stack"
+    "developer": "realityofai32-stack",
+    "descriptions": {
+      "pt": "Player de mídia para fontes IPTV e servidores compatíveis.",
+      "en": "Media player for IPTV sources and compatible servers.",
+      "es": "Reproductor multimedia para fuentes IPTV y servidores compatibles."
+    }
   },
   {
     "n": "OrbisWeb",
@@ -1660,7 +2335,12 @@
       "https://github.com/iHaiDeeZ/OrbisWeb/releases/download/v1.00/OrbisWeb-v01.00.pkg"
     ],
     "v": "v1.00",
-    "developer": "iHaiDeeZ"
+    "developer": "iHaiDeeZ",
+    "descriptions": {
+      "pt": "Navegador WebKit com abas e downloads.",
+      "en": "WebKit browser with tabs and downloads.",
+      "es": "Navegador WebKit con pestañas y descargas."
+    }
   },
   {
     "n": "ps4-app-merge-pkgs",
@@ -1675,7 +2355,12 @@
     "v": "v1.0.2",
     "developer": "VityaSchel",
     "image": "https://raw.githubusercontent.com/VityaSchel/ps4-app-merge-pkgs/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Espelho de projeto de união de pacotes PS4; consulte a fonte.",
+      "en": "Mirror of a PS4 package merging project; consult the source.",
+      "es": "Espejo de un proyecto de unión de paquetes PS4; consulta la fuente."
+    }
   },
   {
     "n": "CyreneLauncher",
@@ -1688,7 +2373,12 @@
       "https://github.com/CyreneLauncher/CyreneLauncher/releases/download/v1.03/Cyrene-Launcher-01.03.pkg"
     ],
     "v": "v1.03",
-    "developer": "CyreneLauncher"
+    "developer": "CyreneLauncher",
+    "descriptions": {
+      "pt": "Launcher de Minecraft Java para PS4.",
+      "en": "Minecraft Java launcher for PS4.",
+      "es": "Lanzador de Minecraft Java para PS4."
+    }
   },
   {
     "n": "PS4-YT-AdBlock-SponsorBlock-Installer",
@@ -1703,7 +2393,12 @@
     "v": "v01.02",
     "developer": "FourZeroCode",
     "image": "https://raw.githubusercontent.com/FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Instala bloqueio de anúncios e SponsorBlock para YouTube compatível.",
+      "en": "Installs ad blocking and SponsorBlock for compatible YouTube versions.",
+      "es": "Instala bloqueo de anuncios y SponsorBlock para YouTube compatible."
+    }
   },
   {
     "n": "PlaytubePS4",
@@ -1716,7 +2411,12 @@
       "https://github.com/LowganDev/PlaytubePS4/releases/download/1.2.0/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "v": "1.2.0",
-    "developer": "LowganDev"
+    "developer": "LowganDev",
+    "descriptions": {
+      "pt": "Cliente YouTube para PS4 com SponsorBlock.",
+      "en": "PS4 YouTube client with SponsorBlock.",
+      "es": "Cliente YouTube para PS4 con SponsorBlock."
+    }
   },
   {
     "n": "JoPlay",
@@ -1729,7 +2429,12 @@
       "https://github.com/JVK3R/JoPlay/releases/download/v1.1.0/JoPlay-1.1.0.pkg"
     ],
     "v": "v1.1.0",
-    "developer": "JVK3R"
+    "developer": "JVK3R",
+    "descriptions": {
+      "pt": "Player de mídia compatível com complementos Stremio.",
+      "en": "Media player compatible with Stremio add-ons.",
+      "es": "Reproductor multimedia compatible con complementos Stremio."
+    }
   },
   {
     "n": "ps4_remote_pkg_installer_nextgen",
@@ -1744,7 +2449,12 @@
     "v": "v0.0.10",
     "developer": "AldySan",
     "image": "https://raw.githubusercontent.com/AldySan/ps4_remote_pkg_installer_nextgen/dev/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Instala pacotes pela rede com controle de transferências.",
+      "en": "Installs packages over the network with transfer controls.",
+      "es": "Instala paquetes por red con controles de transferencia."
+    }
   },
   {
     "n": "OpenOrbis-PS4-Toolchain",
@@ -1757,7 +2467,12 @@
       "https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/releases/download/v0.5.2/OpenOrbis.PS4.Toolchain.v0.5.2.pkg"
     ],
     "v": "v0.5.2",
-    "developer": "OpenOrbis"
+    "developer": "OpenOrbis",
+    "descriptions": {
+      "pt": "Ferramentas para desenvolver homebrew sem SDK oficial.",
+      "en": "Tools for developing homebrew without the official SDK.",
+      "es": "Herramientas para desarrollar homebrew sin el SDK oficial."
+    }
   },
   {
     "n": "PS4-OpenOrbis-Mono",
@@ -1772,7 +2487,12 @@
     "v": "2.0",
     "developer": "marcussacana",
     "image": "https://raw.githubusercontent.com/marcussacana/PS4-OpenOrbis-Mono/OpenGL/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Exemplo de entrada Mono para desenvolvimento homebrew.",
+      "en": "Sample Mono entry point for homebrew development.",
+      "es": "Ejemplo de punto de entrada Mono para desarrollo homebrew."
+    }
   },
   {
     "n": "AJ-GeforceNow-PS4",
@@ -1785,7 +2505,12 @@
       "https://github.com/AJfiles/AJ-GeforceNow-PS4/releases/download/v4.39/AJ-GeforceNowPS4-4.39.pkg"
     ],
     "v": "v4.39",
-    "developer": "AJfiles"
+    "developer": "AJfiles",
+    "descriptions": {
+      "pt": "Cliente nativo de GeForce NOW para PS4 compatível.",
+      "en": "Native GeForce NOW client for compatible PS4 systems.",
+      "es": "Cliente nativo de GeForce NOW para PS4 compatible."
+    }
   },
   {
     "n": "aether-llm",
@@ -1800,7 +2525,12 @@
     "v": "v0.87",
     "developer": "helloitu",
     "image": "https://raw.githubusercontent.com/helloitu/aether-llm/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Disponibiliza modelos de IA via API REST usando llama.cpp.",
+      "en": "Serves AI models through REST APIs using llama.cpp.",
+      "es": "Ofrece modelos de IA mediante API REST usando llama.cpp."
+    }
   },
   {
     "n": "SRB2-PS4",
@@ -1815,7 +2545,12 @@
     "v": "v01.02",
     "developer": "iHaiDeeZ",
     "image": "https://raw.githubusercontent.com/iHaiDeeZ/SRB2-PS4/main/sce_sys/icon0.png",
-    "image_source": "Repositório oficial"
+    "image_source": "Repositório oficial",
+    "descriptions": {
+      "pt": "Port de Sonic Robo Blast 2.",
+      "en": "Sonic Robo Blast 2 port.",
+      "es": "Port de Sonic Robo Blast 2."
+    }
   },
   {
     "n": "ehpit-Projeto-1",
@@ -1828,7 +2563,12 @@
       "https://github.com/ehpit/ehpit-Projeto-1/releases/download/EHPIT_V1.02/EHPIT.V1.02.pkg"
     ],
     "v": "EHPIT_V1.02",
-    "developer": "ehpit"
+    "developer": "ehpit",
+    "descriptions": {
+      "pt": "Gerenciador de downloads homebrew.",
+      "en": "Homebrew download manager.",
+      "es": "Gestor de descargas homebrew."
+    }
   },
   {
     "n": "PS4-PHStore",
@@ -1841,7 +2581,12 @@
       "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2up5/PHStore.pkg"
     ],
     "v": "v2up5",
-    "developer": "PratikHackTR"
+    "developer": "PratikHackTR",
+    "descriptions": {
+      "pt": "Loja de aplicativos homebrew.",
+      "en": "Homebrew application store.",
+      "es": "Tienda de aplicaciones homebrew."
+    }
   },
   {
     "n": "nexo-x4",
@@ -1854,7 +2599,12 @@
       "https://github.com/giruai/nexo-x4/releases/download/v0.2.2/Nexo-X4-v0.2.2-ps4.pkg"
     ],
     "v": "v0.2.2",
-    "developer": "giruai"
+    "developer": "giruai",
+    "descriptions": {
+      "pt": "Cliente nativo de Xbox Cloud Gaming para PS4.",
+      "en": "Native Xbox Cloud Gaming client for PS4.",
+      "es": "Cliente nativo de Xbox Cloud Gaming para PS4."
+    }
   },
   {
     "n": "atlas-trophy-tool",
@@ -1867,7 +2617,12 @@
       "https://github.com/Pauloxzak/atlas-trophy-tool/releases/download/v1.0.3/Atlas-Trophy-Tool-v1.0.3.pkg"
     ],
     "v": "v1.0.3",
-    "developer": "Pauloxzak"
+    "developer": "Pauloxzak",
+    "descriptions": {
+      "pt": "Ferramenta de troféus para firmware compatível.",
+      "en": "Trophy tool for compatible firmware.",
+      "es": "Herramienta de trofeos para firmware compatible."
+    }
   },
   {
     "n": "OpenOrbis-ARM64-Kit",
@@ -1880,7 +2635,12 @@
       "https://github.com/shanerm420/OpenOrbis-ARM64-Kit/releases/download/v0.1.0/IV0000-BREW00083_00-HELLOWORLD000000.pkg"
     ],
     "v": "v0.1.0",
-    "developer": "shanerm420"
+    "developer": "shanerm420",
+    "descriptions": {
+      "pt": "Toolchain OpenOrbis para computadores ARM64.",
+      "en": "OpenOrbis toolchain for ARM64 computers.",
+      "es": "Toolchain OpenOrbis para ordenadores ARM64."
+    }
   },
   {
     "n": "OrbisShelf",
@@ -1893,7 +2653,12 @@
       "https://github.com/apexlions16/OrbisShelf/releases/download/v0.2.0/OrbisShelf-v0.2.0.pkg"
     ],
     "v": "v0.2.0",
-    "developer": "apexlions16"
+    "developer": "apexlions16",
+    "descriptions": {
+      "pt": "Catálogo, downloader e instalador de homebrew.",
+      "en": "Homebrew catalog, downloader and installer.",
+      "es": "Catálogo, gestor de descargas e instalador homebrew."
+    }
   },
   {
     "n": "AnyPad",
@@ -1907,7 +2672,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%2322c55e%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%2322c55e%22%20font-family%3D%22Arial%2Csans-serif%22%3E%F0%9F%8E%AE%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EAnyPad%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2322c55e%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Permite usar controles alternativos como DualShock 4 virtual.",
+      "en": "Enables alternative controllers as virtual DualShock 4 devices.",
+      "es": "Permite usar mandos alternativos como DualShock 4 virtuales."
+    }
   },
   {
     "n": "DualShock 3 bridge",
@@ -1921,7 +2691,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%2360a5fa%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%2360a5fa%22%20font-family%3D%22Arial%2Csans-serif%22%3E%F0%9F%8E%AE%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EDualShock%203%20bridge%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2360a5fa%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Permite usar DualShock 3 por USB ou Bluetooth compatível.",
+      "en": "Enables DualShock 3 over USB or compatible Bluetooth.",
+      "es": "Permite usar DualShock 3 por USB o Bluetooth compatible."
+    }
   },
   {
     "n": "AnyController",
@@ -1935,7 +2710,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%23a78bfa%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23a78bfa%22%20font-family%3D%22Arial%2Csans-serif%22%3E%F0%9F%8E%AE%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EAnyController%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23a78bfa%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Converte controles USB em controles virtuais do PS4.",
+      "en": "Converts USB controllers into virtual PS4 controllers.",
+      "es": "Convierte mandos USB en mandos virtuales de PS4."
+    }
   },
   {
     "n": "ezRemote Server",
@@ -1949,7 +2729,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%2338bdf8%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22Arial%2Csans-serif%22%3E%E2%87%A9%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EezRemote%20Server%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2338bdf8%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Permite transferências e instalações em segundo plano.",
+      "en": "Enables background transfers and installations.",
+      "es": "Permite transferencias e instalaciones en segundo plano."
+    }
   },
   {
     "n": "Xbox 360 USB",
@@ -1963,7 +2748,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%2384cc16%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%2384cc16%22%20font-family%3D%22Arial%2Csans-serif%22%3E%F0%9F%8E%AE%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EXbox%20360%20USB%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2384cc16%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Adiciona suporte a controles Xbox 360 e DualShock 3 com fio.",
+      "en": "Adds wired Xbox 360 and DualShock 3 controller support.",
+      "es": "Añade soporte para mandos Xbox 360 y DualShock 3 con cable."
+    }
   },
   {
     "n": "PS4Drive",
@@ -1977,7 +2767,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%23f59e0b%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f59e0b%22%20font-family%3D%22Arial%2Csans-serif%22%3E%E2%96%B0%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EPS4Drive%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23f59e0b%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Gerencia arquivos do PS4 pelo navegador na rede local.",
+      "en": "Manages PS4 files through a browser on the local network.",
+      "es": "Gestiona archivos de PS4 desde el navegador en la red local."
+    }
   },
   {
     "n": "Plugins Mgr",
@@ -1991,7 +2786,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%23c084fc%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23c084fc%22%20font-family%3D%22Arial%2Csans-serif%22%3E%E2%9A%99%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EPlugins%20Mgr%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23c084fc%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ELF",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Gerencia plugins GoldHEN pelo navegador.",
+      "en": "Manages GoldHEN plugins through a browser.",
+      "es": "Gestiona plugins GoldHEN desde el navegador."
+    }
   },
   {
     "n": "Descent",
@@ -2005,7 +2805,12 @@
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%20viewBox%3D%220%200%20480%20270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23101827%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%22105%22%20r%3D%2268%22%20fill%3D%22%23f43f5e%22%20opacity%3D%22.16%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22140%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f43f5e%22%20font-family%3D%22Arial%2Csans-serif%22%3E%E2%9C%A6%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3EDescent%3C%2Ftext%3E%3Ctext%20x%3D%22240%22%20y%3D%22239%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23f43f5e%22%3EPS4%20%E2%80%A2%20CAPA%20ILUSTRATIVA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "description_source": "Brewology",
     "format": "ZIP",
-    "image_source": "Capa ilustrativa PhantomNexo"
+    "image_source": "Capa ilustrativa PhantomNexo",
+    "descriptions": {
+      "pt": "Port de Descent I e II; requer arquivos originais.",
+      "en": "Descent I and II port requiring original files.",
+      "es": "Port de Descent I y II que requiere archivos originales."
+    }
   },
   {
     "n": "DualSense-PS4",
@@ -2018,7 +2823,12 @@
     "versions": [],
     "image": "",
     "description_source": "Brewology",
-    "format": "BIN"
+    "format": "BIN",
+    "descriptions": {
+      "pt": "Permite conectar DualSense via Bluetooth.",
+      "en": "Enables DualSense connection over Bluetooth.",
+      "es": "Permite conectar DualSense por Bluetooth."
+    }
   },
   {
     "n": "KeepAwake",
@@ -2031,7 +2841,12 @@
     "versions": [],
     "image": "",
     "description_source": "Brewology",
-    "format": "BIN"
+    "format": "BIN",
+    "descriptions": {
+      "pt": "Mantém o console ativo durante transferências.",
+      "en": "Keeps the console awake during transfers.",
+      "es": "Mantiene la consola activa durante transferencias."
+    }
   },
   {
     "n": "Fan control",
@@ -2044,6 +2859,11 @@
     "versions": [],
     "image": "",
     "description_source": "Brewology",
-    "format": "ELF"
+    "format": "ELF",
+    "descriptions": {
+      "pt": "Ajusta o limiar da ventoinha; experimental.",
+      "en": "Adjusts the fan threshold; experimental.",
+      "es": "Ajusta el umbral del ventilador; experimental."
+    }
   }
 ]
