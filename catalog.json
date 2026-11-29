@@ -2006,5 +2006,44 @@
     "description_source": "Brewology",
     "format": "ZIP",
     "image_source": "Capa ilustrativa PhantomNexo"
+  },
+  {
+    "n": "DualSense-PS4",
+    "c": "Ferramentas",
+    "d": "Permite conectar o controle DualSense ao PS4 por Bluetooth, com indicação de bateria.",
+    "u": "https://store.brewology.com/ps4/dualsense-ps4/",
+    "pkg": "https://store.brewology.com/dl/16592/DualSense-PS4.bin",
+    "v": "1.2.0",
+    "developer": "Diramix",
+    "versions": [],
+    "image": "",
+    "description_source": "Brewology",
+    "format": "BIN"
+  },
+  {
+    "n": "KeepAwake",
+    "c": "Ferramentas",
+    "d": "Mantém o PS4 ativo durante transferências, com temporizador e painel de controle local.",
+    "u": "https://store.brewology.com/ps4/keepawake/",
+    "pkg": "https://store.brewology.com/dl/19624/keepawake_ps4_v1.5.0.bin",
+    "v": "1.5.0",
+    "developer": "mortyzip",
+    "versions": [],
+    "image": "",
+    "description_source": "Brewology",
+    "format": "BIN"
+  },
+  {
+    "n": "Fan control",
+    "c": "Ferramentas",
+    "d": "Ajusta o limiar de temperatura da ventoinha. Experimental; testado pelo autor no PS4 Pro firmware 12.52.",
+    "u": "https://store.brewology.com/ps4/fan-control/",
+    "pkg": "https://store.brewology.com/dl/6150/fan_control.elf",
+    "v": "1.1",
+    "developer": "grimstatic",
+    "versions": [],
+    "image": "",
+    "description_source": "Brewology",
+    "format": "ELF"
   }
 ]
