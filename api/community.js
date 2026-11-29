@@ -1,13 +1,13 @@
 const crypto = require('node:crypto');
 const hash = s => crypto.createHash('sha256').update(s).digest('hex');
 async function redis(...args) {
- const response=await fetch(process.env.UPSTASH_REDIS_REST_URL,{method:'POST',headers:{Authorization:'Bearer '+process.env.UPSTASH_REDIS_REST_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(args)});
+ const response=await fetch((process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL),{method:'POST',headers:{Authorization:'Bearer '+(process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN),'Content-Type':'application/json'},body:JSON.stringify(args)});
  if(!response.ok)throw Error('storage');
  const data=await response.json();if(data.error)throw Error('storage');return data.result;
 }
 module.exports=async function(req,res){
  res.setHeader('Cache-Control','no-store');
- if(!process.env.UPSTASH_REDIS_REST_URL||!process.env.UPSTASH_REDIS_REST_TOKEN)return res.status(503).json({error:'Storage not configured'});
+ if(!(process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL)||!(process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN))return res.status(503).json({error:'Storage not configured'});
  try{
  const b=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
  const action=req.method==='GET'?req.query.action:b.action;
