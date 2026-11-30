@@ -8,9 +8,9 @@
   "RommPS": "https://store.brewology.com/dl/28132/romm-sync-ps4.pkg",
   "GMCA (amansingh909)": "https://store.brewology.com/dl/28053/IV0001-GMCA00000_00-GMCA000000003800.pkg",
   "BTAudio4": "https://store.brewology.com/dl/27995/BTAudio4-2.0.0.pkg",
-  "Playtube": "https://store.brewology.com/dl/27901/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+  "Playtube": "https://store.brewology.com/dl/28830/IV0001-PLTB00000_00-PLTB000000100000.pkg",
   "Switchfin": "https://store.brewology.com/dl/27896/IV0001-SFIN00000_00-SFIN000000009600.pkg",
-  "Playfin": "https://store.brewology.com/dl/20484/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+  "Playfin": "https://store.brewology.com/dl/28876/IV0001-PLFN00000_00-PLFN000000100000.pkg",
   "GMCA": "https://store.brewology.com/dl/19277/IV0001-GMCA00000_00-GMCA000000003100.pkg",
   "PS4 IPTV": "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg",
   "PS4 Torrent (angeloINTJ)": "https://store.brewology.com/dl/19617/UP0000-BTRC00001_00-0000000000000000.pkg",
@@ -95,7 +95,7 @@
   "pEMU": "https://store.brewology.com/dl/5932/IV0001-PFBN00001_00-PFBN000017020000.pkg",
   "PS4-P8": "https://store.brewology.com/dl/16579/ps4-p8.pkg",
   "YT AdBlock + SponsorBlock Installer": "https://store.brewology.com/dl/28519/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg",
-  "Plugins Manager": "https://store.brewology.com/dl/28375/plugins.manager.pkg",
+  "Plugins Manager": "https://store.brewology.com/dl/28795/plugins.manager.pkg",
   "ezRemote Client": "https://store.brewology.com/dl/28047/ezremote_client.pkg",
   "PS MTP Explorer": "https://github.com/nueex/ps-mtp-explorer/releases/download/v3.0/PS-MTP-Explorer-3.0.pkg",
   "Remote Package Installer NextGen": "https://store.brewology.com/dl/19282/RemotePkgInstallerNextGen-0.0.10.pkg",
@@ -163,5 +163,10 @@
   "DualSense-PS4": "https://store.brewology.com/dl/16592/DualSense-PS4.bin",
   "KeepAwake": "https://store.brewology.com/dl/19624/keepawake_ps4_v1.5.0.bin",
   "Fan control": "https://store.brewology.com/dl/6150/fan_control.elf",
-  "Infinitykkj-STORE-PS4": "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg"
+  "Infinitykkj-STORE-PS4": "https://github.com/infinitykkj/Infinitykkj-STORE-PS4/releases/download/app/app.pkg",
+  "Mari0 PS4": "https://github.com/iHaiDeeZ/mari0-ps4/releases/download/v1.6-ps4.1/IV0000-MARI00006_00-MARI000000000000.pkg",
+  "GoldHEN": "https://github.com/GoldHEN/GoldHEN/releases",
+  "GoldHEN Plugins Repository": "https://github.com/GoldHEN/GoldHEN_Plugins_Repository/releases",
+  "GoldHEN Cheat Repository": "https://github.com/GoldHEN/GoldHEN_Cheat_Repository",
+  "ConsoleMods PS4 — Cheats, patches e plugins": "https://consolemods.org/wiki/PS4:Using_Cheats_Patches_and_Plugins"
 }

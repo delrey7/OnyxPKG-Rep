@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/27901/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/28830/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/27901/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/28830/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -190,11 +190,11 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/20484/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/28876/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/20484/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/28876/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/412/icon-56746fa705a7.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Cliente Jellyfin para vídeos e música.",
@@ -1653,9 +1653,9 @@
     "c": "Ferramentas",
     "d": "Lists the games and apps installed on the PS4 next to the plugin files in GoldHEN's plugins folder. Pick a game and choose which plugins load with it, or pick a plugin and mark every game it should load for. A plugin can also be made a default, so it loads with every app. In My Plugins, R3 switches between a list and a grid of pictures: put a PNG with the same name next to a plugin, such as orbisnet.png beside orbisnet.sprx.",
     "u": "https://store.brewology.com/ps4/plugins-manager/",
-    "pkg": "https://store.brewology.com/dl/28375/plugins.manager.pkg",
+    "pkg": "https://store.brewology.com/dl/28795/plugins.manager.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28375/plugins.manager.pkg"
+      "https://store.brewology.com/dl/28795/plugins.manager.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5131/icon-2b88c7e2e072.png",
     "description_source": "Brewology",
