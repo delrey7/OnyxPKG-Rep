@@ -20,9 +20,9 @@
     "c": "Aplicativos",
     "d": "Downloads resume, can use up to 8 connections, and go to the console or a USB drive. The queue is kept when you close the app. FPKGi+ can install a package once it's downloaded, launch or delete installed titles, and tell you when installed homebrew has a newer release on GitHub. It has two themes, Modern and Retro arcade.",
     "u": "https://store.brewology.com/ps4/fpkgi/",
-    "pkg": "https://store.brewology.com/dl/28685/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+    "pkg": "https://store.brewology.com/dl/28974/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28685/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
+      "https://store.brewology.com/dl/28974/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5566/icon-9a4a5e996b32.png",
     "description_source": "Brewology",
@@ -54,9 +54,9 @@
     "c": "Aplicativos",
     "d": "There's no central server. Each server lives on the console that created it, and friends join with a code. Over the internet the hosting console opens a tunnel through the public bore.pub service (or your own Orbit relay), so anyone with your code can reach it. The Privacy Shield is on by default: no other console ever connects to your own IP address, and invitation codes never contain it. Connections are encrypted (with a fresh key per connection between 1.3 consoles), but the host can read its servers' messages and stores them unencrypted.",
     "u": "https://store.brewology.com/ps4/orbit/",
-    "pkg": "https://store.brewology.com/dl/28655/ORBIT-PS4-1.3.0-TEST.pkg",
+    "pkg": "https://store.brewology.com/dl/28992/ORBIT-PS4-1.5.0-TEST.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28655/ORBIT-PS4-1.3.0-TEST.pkg"
+      "https://store.brewology.com/dl/28992/ORBIT-PS4-1.5.0-TEST.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/7739/icon-5e5bebf7f7f0.png",
     "description_source": "Brewology",
@@ -71,9 +71,9 @@
     "c": "Aplicativos",
     "d": "Folders show as a list or a grid of artwork, sorted by name, date or size. Anything can be made a favourite, and videos remember where you stopped, with a Continue watching shelf on the home screen. The player has chapters, audio and subtitle tracks, speed, night mode, a sleep timer and an Up next countdown for the next file in the folder. Music plays over a visualiser, and photos get a slideshow with pan and zoom.",
     "u": "https://store.brewology.com/ps4/jtplay/",
-    "pkg": "https://store.brewology.com/dl/28243/IV0000-BREW04327_00-JTPLAY0000000000.pkg",
+    "pkg": "https://store.brewology.com/dl/29014/IV0000-BREW04327_00-JTPLAY0000000000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28243/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
+      "https://store.brewology.com/dl/29014/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/427/icon-723d3b54e0e0.png",
     "description_source": "Brewology",
@@ -137,7 +137,7 @@
   {
     "n": "BTAudio4",
     "c": "Aplicativos",
-    "d": "GoldHEN needs FTP (port 2121) and BinLoader (port 9090) turned on. Install the PKG with GoldHEN's Package Installer, then start Bluetooth Audio from the home screen. The app sends its own payload to BinLoader and swaps out a running payload from a different release, which cuts the sound for a moment and needs a free BinLoader slot. BinLoader takes one payload per jailbreak, so don't send another from a PC as well. The .bin can also be sent on its own, and the developer's Python scripts add it to GoldHEN's AutoRun list.",
+    "d": "Payload (.bin): download BTAudio4-2.0.0.bin under Files, then send it from a computer on the same network to your PS4's payload loader, such as GoldHEN's BinLoader on port 9090. A payload sender does it, or nc <PS4 address> 9090 < BTAudio4-2.0.0.bin.",
     "u": "https://store.brewology.com/ps4/btaudio4/",
     "pkg": "https://store.brewology.com/dl/27995/BTAudio4-2.0.0.pkg",
     "versions": [
@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/28830/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/28941/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28830/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/28941/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -190,9 +190,9 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/28876/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/28937/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28876/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/28937/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
@@ -378,9 +378,9 @@
     "c": "Aplicativos",
     "d": "Home has Continue Watching, Next Up, what's on Live TV now and the latest films, shows and music. Libraries are poster grids with an A to Z jump bar. H264 video in MP4, MKV or MOV and most music formats play straight from the server, and the server converts everything else. Playback goes up to 1080p at 20 Mbps by default. Video is decoded in software and audio is stereo. TV shows play on to the next episode, and intros and credits can be skipped if the server has markers for them (Jellyfin 10.10 or newer with a plugin such as Intro Skipper).",
     "u": "https://store.brewology.com/ps4/jellyfin-for-ps4/",
-    "pkg": "https://store.brewology.com/dl/14303/IV0000-JFPS40000_00-JELLYFINPS400000.pkg",
+    "pkg": "https://store.brewology.com/dl/28977/IV0000-JFPS40000_00-JELLYFINPS400000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/14303/IV0000-JFPS40000_00-JELLYFINPS400000.pkg"
+      "https://store.brewology.com/dl/28977/IV0000-JFPS40000_00-JELLYFINPS400000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/410/icon-da766eb66e56.png",
     "description_source": "Brewology",
@@ -1187,11 +1187,11 @@
   {
     "n": "EmuSuNi",
     "c": "Emuladores",
-    "d": "| Consola | Emulador base | Formatos | BIOS | Online ||---|---|---|---|---|| Super Nintendo | Snes9x 1.63 | .sfc .smc .swc .fig .bs | No hace falta | Con amigos || NES y Famicom Disk System | FCEUmm | .nes .fds .unf .unif | No hace falta | Con amigos || Nintendo 64 | Mupen64Plus-Next | .z64 .n64 .v64 | No hace falta | — || Game Boy y Game Boy Color | mGBA | .gb .sgb .dmg .gbc .cgb | No hace falta | Cable link || Game Boy Advance | mGBA | .gba .agb | No hace falta | Cable link || PlayStation | SwanStation | .cue .bin .chd .pbp .m3u .iso .img .ecm .mds | No hace falta | — || Nintendo DS | melonDS DS 1.4.0 | .nds .ids | No hace falta | Wiimmfi || Nintendo 3DS (EXPERIMENTAL) | Azahar 2126.2 | .3ds .cci .cxi .3dsx descifrados | No hace falta | — || PSP | PPSSPP 1.20.4 | .iso .cso .chd .pbp .elf | No hace falta | Servidores de fans y ad hoc || Dreamcast | Flycast 2.7 | .gdi .cdi .chd .cue .m3u | No hace falta | DCNet || NAOMI y NAOMI 2 | Flycast 2.7 | Sets de MAME .zip .7z, imágenes .dat .bin | Necesaria, no incluida: naomi.zip, naomi2.zip | — || Atomiswave | Flycast 2.7 | Sets de MAME .zip .7z | Necesaria, no incluida: awbios.zip | — || SG-1000 | Genesis Plus GX | .sg .sc | No hace falta | Con amigos || Master System | Genesis Plus GX | .sms .bms | No hace falta | Con amigos || Game Gear | Genesis Plus GX | .gg | No hace falta | Con amigos || Genesis / Mega Drive | Genesis Plus GX | .md .gen .smd .bin .mdx .68k .sgd | No hace falta | Con amigos || Sega Saturn (EXPERIMENTAL) | Yaba",
+    "d": "| Consola | Emulador base | Formatos | BIOS | Online ||---|---|---|---|---|| Super Nintendo | Snes9x 1.63 | .sfc .smc .swc .fig .bs | No hace falta | Con amigos || NES y Famicom Disk System | FCEUmm | .nes .fds .unf .unif | No hace falta | Con amigos || Nintendo 64 | Mupen64Plus-Next | .z64 .n64 .v64 | No hace falta | Con amigos || Game Boy y Game Boy Color | mGBA | .gb .sgb .dmg .gbc .cgb | No hace falta | Cable link || Game Boy Advance | mGBA | .gba .agb | No hace falta | Cable link || PlayStation | SwanStation | .cue .bin .chd .pbp .m3u .iso .img .ecm .mds | No hace falta | Con amigos || Nintendo DS | melonDS DS 1.4.0 | .nds .ids | No hace falta | Wiimmfi || Nintendo 3DS (EXPERIMENTAL) | Azahar 2126.2 | .3ds .cci .cxi .3dsx descifrados | No hace falta | — || PSP | PPSSPP 1.20.4 | .iso .cso .chd .pbp .elf | No hace falta | Servidores de fans y ad hoc || Dreamcast | Flycast 2.7 | .gdi .cdi .chd .cue .m3u | No hace falta | DCNet || NAOMI y NAOMI 2 | Flycast 2.7 | Sets de MAME .zip .7z, imágenes .dat .bin | Necesaria, no incluida: naomi.zip, naomi2.zip | — || Atomiswave | Flycast 2.7 | Sets de MAME .zip .7z | Necesaria, no incluida: awbios.zip | — || SG-1000 | Genesis Plus GX | .sg .sc | No hace falta | Con amigos || Master System | Genesis Plus GX | .sms .bms | No hace falta | Con amigos || Game Gear | Genesis Plus GX | .gg | No hace falta | Con amigos || Genesis / Mega Drive | Genesis Plus GX | .md .gen .smd .bin .mdx .68k .sgd | No hace falta | Con amigos || Sega Saturn (EX",
     "u": "https://store.brewology.com/ps4/emusuni/",
-    "pkg": "https://store.brewology.com/dl/28014/EmuSuNi-v00.25.pkg",
+    "pkg": "https://store.brewology.com/dl/29039/EmuSuNi-v00.27.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28014/EmuSuNi-v00.25.pkg"
+      "https://store.brewology.com/dl/29039/EmuSuNi-v00.27.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/375/icon-60b085347b66.png",
     "description_source": "Brewology",
@@ -1274,9 +1274,9 @@
     "c": "Emuladores",
     "d": "Install the package with GoldHEN's package installer. Each game goes in its own folder in /data/pcps4/games/ with a pcps4.txt that gives its name and its .exe (name=, exe=, arg=, env=). You bring the games. For Minecraft you need your own copy and Java 25, and scripts in the repository's tools/minecraft folder download the official game files. GoldHEN's FTP and klog plugins are used for copying files and reading logs.",
     "u": "https://store.brewology.com/ps4/pcps4/",
-    "pkg": "https://store.brewology.com/dl/16637/PCPS4-v0.1.0-alpha.pkg",
+    "pkg": "https://store.brewology.com/dl/28924/PCPS4-launcher-0.5.1.pkg",
     "versions": [
-      "https://store.brewology.com/dl/16637/PCPS4-v0.1.0-alpha.pkg"
+      "https://store.brewology.com/dl/28924/PCPS4-launcher-0.5.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5173/icon-a1a2927d47ff.png",
     "description_source": "Brewology",
@@ -1756,9 +1756,9 @@
     "c": "Ferramentas",
     "d": "An encrypted save is two files, the save image and its 96-byte .bin key, in a folder named after the game's title ID. Bulk Resign leaves PS4/IMPORT/ alone and skips saves it has already resigned. The PS4 only reads saves from PS4/SAVEDATA/<account-id>/<TITLE_ID>/, so move a resigned title ID folder straight under your account's folder before you use it.",
     "u": "https://store.brewology.com/ps4/ps4-save-signer/",
-    "pkg": "https://store.brewology.com/dl/18133/IV0000-PSSS00001_00-PS4SAVESIGNER000.pkg",
+    "pkg": "https://store.brewology.com/dl/18133/IV0000-PSSS00001_00-PS4SAVESIGNER000_brewology_com.pkg",
     "versions": [
-      "https://store.brewology.com/dl/18133/IV0000-PSSS00001_00-PS4SAVESIGNER000.pkg",
+      "https://store.brewology.com/dl/18133/IV0000-PSSS00001_00-PS4SAVESIGNER000_brewology_com.pkg",
       "https://store.brewology.com/dl/28191/ps4-save-signer-build_0420aaa2.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5161/icon-c447df9173d0.png",
@@ -2936,5 +2936,31 @@
     "format": "Guia",
     "resource": true,
     "versions": []
+  },
+  {
+    "n": "Lodestar-PS4",
+    "c": "Aplicativos",
+    "d": "PS4 homebrew utility for managing and mounting local packages from USB or console storage.",
+    "description_source": "GitHub",
+    "u": "https://github.com/felipebasurto/Lodestar-PS4",
+    "pkg": "https://github.com/felipebasurto/Lodestar-PS4/releases/download/v3.1.1/lodestar-panel.pkg",
+    "versions": [
+      "https://github.com/felipebasurto/Lodestar-PS4/releases/download/v3.1.1/lodestar-panel.pkg"
+    ],
+    "v": "v3.1.1",
+    "developer": "felipebasurto"
+  },
+  {
+    "n": "TPSLauncher",
+    "c": "Aplicativos",
+    "d": "Port do TLauncher (Minecraft Java Launcher) para PS4 desbloqueado (Homebrew PKG / Orbis).",
+    "description_source": "GitHub",
+    "u": "https://github.com/joaopradott-spec/TPSLauncher",
+    "pkg": "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.06/TPSLauncher-02.06.pkg",
+    "versions": [
+      "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.06/TPSLauncher-02.06.pkg"
+    ],
+    "v": "v02.06",
+    "developer": "joaopradott-spec"
   }
 ]
