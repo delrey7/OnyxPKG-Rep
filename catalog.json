@@ -54,9 +54,9 @@
     "c": "Aplicativos",
     "d": "There's no central server. Each server lives on the console that created it, and friends join with a code. Over the internet the hosting console opens a tunnel through the public bore.pub service (or your own Orbit relay), so anyone with your code can reach it. The Privacy Shield is on by default: no other console ever connects to your own IP address, and invitation codes never contain it. Connections are encrypted (with a fresh key per connection between 1.3 consoles), but the host can read its servers' messages and stores them unencrypted.",
     "u": "https://store.brewology.com/ps4/orbit/",
-    "pkg": "https://store.brewology.com/dl/28992/ORBIT-PS4-1.5.0-TEST.pkg",
+    "pkg": "https://store.brewology.com/dl/29267/ORBIT-PS4-1.5.1.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28992/ORBIT-PS4-1.5.0-TEST.pkg"
+      "https://store.brewology.com/dl/29267/ORBIT-PS4-1.5.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/7739/icon-5e5bebf7f7f0.png",
     "description_source": "Brewology",
@@ -88,9 +88,9 @@
     "c": "Aplicativos",
     "d": "The pictures come from ten built-in visualizers and 130 MilkDrop presets picked from the Cream of the Crop pack. Favourites and recent presets are remembered, and AUTO moves to the next preset every 5 seconds to 10 minutes. Your own presets go in HYPNOTIC/presets on the USB drive or in /data/hypnotic/presets: open Visualizers, Imported and press Square to rescan. Some won't load, as they need textures or effects it can't do yet. Mic Mode draws from a headset microphone on a controller paired with the PS4.",
     "u": "https://store.brewology.com/ps4/hypnotic/",
-    "pkg": "https://store.brewology.com/dl/28176/HYPNOTIC-0.84.pkg",
+    "pkg": "https://store.brewology.com/dl/29218/HYPNOTIC-1.08.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28176/HYPNOTIC-0.84.pkg"
+      "https://store.brewology.com/dl/29218/HYPNOTIC-1.08.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5140/icon-82ee0e44ce02.png",
     "description_source": "Brewology",
@@ -105,9 +105,9 @@
     "c": "Aplicativos",
     "d": "There are presets for RetroArch, pSNES, pNES, pGEN, pGBA, pFBN, mGBA, SNESUI, EmuSuNi, NPS64, DolphinPS4, Resonance and PS4SX2, and the folders for each platform can be set by hand. The setup connects to the server, has you approve the console in RomM with a QR code or a code, and shows what the first sync will do. Back up your emulator save folders first. An activity log shows what synced, and conflicts can be settled and older versions restored in the app or on the web page. A server behind a client certificate works too: add the .p12 file during setup.",
     "u": "https://store.brewology.com/ps4/rommps/",
-    "pkg": "https://store.brewology.com/dl/28132/romm-sync-ps4.pkg",
+    "pkg": "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28132/romm-sync-ps4.pkg"
+      "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5594/icon-2b619e4119f7.png",
     "description_source": "Brewology",
@@ -190,9 +190,9 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/28937/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/29207/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28937/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/29207/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
@@ -3151,5 +3151,31 @@
       "en": "Alternative PS4 homebrew environment; check compatibility and instructions at the source.",
       "es": "Entorno homebrew alternativo para PS4; consulta la compatibilidad y las instrucciones en la fuente."
     }
+  },
+  {
+    "n": "FPKGiPLUS-PS4",
+    "c": "Aplicativos",
+    "d": "A package browser, downloader and installer for the PS4: your content lists, with covers, details and a download queue.",
+    "description_source": "GitHub",
+    "u": "https://github.com/jw-notes/FPKGiPLUS-PS4",
+    "pkg": "https://github.com/jw-notes/FPKGiPLUS-PS4/releases/download/v01.06/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+    "versions": [
+      "https://github.com/jw-notes/FPKGiPLUS-PS4/releases/download/v01.06/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
+    ],
+    "v": "v01.06",
+    "developer": "jw-notes"
+  },
+  {
+    "n": "JkPro",
+    "c": "Aplicativos",
+    "d": "JkPro: PS4 homebrew launcher for your own PES 2013 PC copy: native 1080p High 60, and online play on ThirteenServer (online needs patch 1.04 + Data Pack 6, imported via DATA PACKS)",
+    "description_source": "GitHub",
+    "u": "https://github.com/Salru13/JkPro",
+    "pkg": "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg",
+    "versions": [
+      "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg"
+    ],
+    "v": "v1.03",
+    "developer": "Salru13"
   }
 ]
