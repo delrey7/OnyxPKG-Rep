@@ -71,9 +71,9 @@
     "c": "Aplicativos",
     "d": "Folders show as a list or a grid of artwork, sorted by name, date or size. Anything can be made a favourite, and videos remember where you stopped, with a Continue watching shelf on the home screen. The player has chapters, audio and subtitle tracks, speed, night mode, a sleep timer and an Up next countdown for the next file in the folder. Music plays over a visualiser, and photos get a slideshow with pan and zoom.",
     "u": "https://store.brewology.com/ps4/jtplay/",
-    "pkg": "https://store.brewology.com/dl/29014/IV0000-BREW04327_00-JTPLAY0000000000.pkg",
+    "pkg": "https://store.brewology.com/dl/29476/IV0000-BREW04327_00-JTPLAY0000000000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29014/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
+      "https://store.brewology.com/dl/29476/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/427/icon-723d3b54e0e0.png",
     "description_source": "Brewology",
@@ -88,9 +88,9 @@
     "c": "Aplicativos",
     "d": "The pictures come from ten built-in visualizers and 130 MilkDrop presets picked from the Cream of the Crop pack. Favourites and recent presets are remembered, and AUTO moves to the next preset every 5 seconds to 10 minutes. Your own presets go in HYPNOTIC/presets on the USB drive or in /data/hypnotic/presets: open Visualizers, Imported and press Square to rescan. Some won't load, as they need textures or effects it can't do yet. Mic Mode draws from a headset microphone on a controller paired with the PS4.",
     "u": "https://store.brewology.com/ps4/hypnotic/",
-    "pkg": "https://store.brewology.com/dl/29218/HYPNOTIC-1.08.pkg",
+    "pkg": "https://store.brewology.com/dl/29518/HYPNOTIC-1.11.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29218/HYPNOTIC-1.08.pkg"
+      "https://store.brewology.com/dl/29518/HYPNOTIC-1.11.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5140/icon-82ee0e44ce02.png",
     "description_source": "Brewology",
@@ -137,11 +137,11 @@
   {
     "n": "BTAudio4",
     "c": "Aplicativos",
-    "d": "Payload (.bin): download BTAudio4-2.0.0.bin under Files, then send it from a computer on the same network to your PS4's payload loader, such as GoldHEN's BinLoader on port 9090. A payload sender does it, or nc <PS4 address> 9090 < BTAudio4-2.0.0.bin.",
+    "d": "Payload (.bin): download BTAudio4-2.0.1.bin under Files, then send it from a computer on the same network to your PS4's payload loader, such as GoldHEN's BinLoader on port 9090. A payload sender does it, or nc <PS4 address> 9090 < BTAudio4-2.0.1.bin.",
     "u": "https://store.brewology.com/ps4/btaudio4/",
-    "pkg": "https://store.brewology.com/dl/27995/BTAudio4-2.0.0.pkg",
+    "pkg": "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg",
     "versions": [
-      "https://store.brewology.com/dl/27995/BTAudio4-2.0.0.pkg"
+      "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5116/icon-dd4db9dcada5.png",
     "description_source": "Brewology",
@@ -327,9 +327,9 @@
     "c": "Aplicativos",
     "d": "Talks to the server directly, with no transcoding proxy in between. You need a Tvheadend server on your network with an HTSP user (the default port is 9982). Playing recordings needs HTSP version 8 or later, which Tvheadend 4.2 and newer have. Several servers can be saved. They're kept in /data/tvhp/tvhp.cfg.",
     "u": "https://store.brewology.com/ps4/tvhp/",
-    "pkg": "https://store.brewology.com/dl/15811/IV0000-BREW04328_00-TVHP000000000000.pkg",
+    "pkg": "https://store.brewology.com/dl/29491/tvhp-v1.00.pkg",
     "versions": [
-      "https://store.brewology.com/dl/15811/IV0000-BREW04328_00-TVHP000000000000.pkg"
+      "https://store.brewology.com/dl/29491/tvhp-v1.00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/428/icon-b7a409c3575f.png",
     "description_source": "Brewology",
