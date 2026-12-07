@@ -71,9 +71,9 @@
     "c": "Aplicativos",
     "d": "Folders show as a list or a grid of artwork, sorted by name, date or size. Anything can be made a favourite, and videos remember where you stopped, with a Continue watching shelf on the home screen. The player has chapters, audio and subtitle tracks, speed, night mode, a sleep timer and an Up next countdown for the next file in the folder. Music plays over a visualiser, and photos get a slideshow with pan and zoom.",
     "u": "https://store.brewology.com/ps4/jtplay/",
-    "pkg": "https://store.brewology.com/dl/29476/IV0000-BREW04327_00-JTPLAY0000000000.pkg",
+    "pkg": "https://store.brewology.com/dl/29595/jtplay-v1.00.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29476/IV0000-BREW04327_00-JTPLAY0000000000.pkg"
+      "https://store.brewology.com/dl/29595/jtplay-v1.00.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/427/icon-723d3b54e0e0.png",
     "description_source": "Brewology",
@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/29287/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/29666/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29287/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/29666/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -190,9 +190,9 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/29207/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29207/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
@@ -327,9 +327,9 @@
     "c": "Aplicativos",
     "d": "Talks to the server directly, with no transcoding proxy in between. You need a Tvheadend server on your network with an HTSP user (the default port is 9982). Playing recordings needs HTSP version 8 or later, which Tvheadend 4.2 and newer have. Several servers can be saved. They're kept in /data/tvhp/tvhp.cfg.",
     "u": "https://store.brewology.com/ps4/tvhp/",
-    "pkg": "https://store.brewology.com/dl/29491/tvhp-v1.00.pkg",
+    "pkg": "https://store.brewology.com/dl/29591/tvhp-v1.11.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29491/tvhp-v1.00.pkg"
+      "https://store.brewology.com/dl/29591/tvhp-v1.11.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/428/icon-b7a409c3575f.png",
     "description_source": "Brewology",
