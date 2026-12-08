@@ -173,9 +173,9 @@
     "c": "Aplicativos",
     "d": "It can also play from WebDAV, HTTP(S), SFTP and FTP sources, added under remotes in its config.json. There are downloads for watching offline, a dashboard for the server's sessions and activity (and library rescans), danmaku through jellyfin-plugin-danmu, and MirrorPlay for picking what to play from your phone. The interface is in 14 languages. Version 0.9.4 added an eBook viewer.",
     "u": "https://store.brewology.com/ps4/switchfin/",
-    "pkg": "https://store.brewology.com/dl/27896/IV0001-SFIN00000_00-SFIN000000009600.pkg",
+    "pkg": "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/27896/IV0001-SFIN00000_00-SFIN000000009600.pkg"
+      "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/389/icon-476f9d5094eb.png",
     "description_source": "Brewology",
@@ -1257,9 +1257,9 @@
     "c": "Emuladores",
     "d": "L3 + R3 opens the pause menu, with eight save state slots per game, the display settings and the way back to the library. Internal resolution switches between native and 2x without reloading, and the picture can be 4:3, stretched 16:9 or, for Super Mario 64 USA Rev 0 and Super Smash Bros. USA Rev 0, an experimental widescreen mode that patches the game's projection. Up to four controllers work, with Rumble Pak vibration in the games that support it, or a Memory Pak. Settings are kept per game, and the interface is in English or Spanish.",
     "u": "https://store.brewology.com/ps4/nps64/",
-    "pkg": "https://store.brewology.com/dl/18472/NPS64-by-lTunix-00.75.pkg",
+    "pkg": "https://store.brewology.com/dl/29786/NPS64-by-lTunix-00.77.pkg",
     "versions": [
-      "https://store.brewology.com/dl/18472/NPS64-by-lTunix-00.75.pkg"
+      "https://store.brewology.com/dl/29786/NPS64-by-lTunix-00.77.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5168/icon-c7c6c330032c.png",
     "description_source": "Brewology",
@@ -3177,5 +3177,17 @@
     ],
     "v": "v1.03",
     "developer": "Salru13"
+  },
+  {
+    "n": "PKG Merger",
+    "c": "Aplicativos",
+    "d": "Split the .pkg on a Windows PC with PkgSplitter (on the developer's GitHub release page), copy the parts one at a time to /data/pkg_merger on the PS4, then open PKG Merger, pick the game and press X twice. The joined file goes to /data/pkg, ready for the Package Installer in Debug Settings. It can start with the parts already copied and carry on as the rest arrive.",
+    "u": "https://store.brewology.com/ps4/ps4-pkg-merger/",
+    "pkg": "https://store.brewology.com/dl/29726/IV0000-PKGM20000_00-PKGMERGER2000000.pkg",
+    "versions": [
+      "https://store.brewology.com/dl/29726/IV0000-PKGM20000_00-PKGMERGER2000000.pkg"
+    ],
+    "description_source": "Brewology",
+    "image": "https://store.brewology.com/v2/shots/ps4/7836/icon-67f548d69c5e.png"
   }
 ]

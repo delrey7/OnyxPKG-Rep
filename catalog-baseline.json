@@ -9,7 +9,7 @@
   "GMCA (amansingh909)": "https://store.brewology.com/dl/28053/IV0001-GMCA00000_00-GMCA000000003800.pkg",
   "BTAudio4": "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg",
   "Playtube": "https://store.brewology.com/dl/29666/IV0001-PLTB00000_00-PLTB000000100000.pkg",
-  "Switchfin": "https://store.brewology.com/dl/27896/IV0001-SFIN00000_00-SFIN000000009600.pkg",
+  "Switchfin": "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg",
   "Playfin": "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg",
   "GMCA": "https://store.brewology.com/dl/19277/IV0001-GMCA00000_00-GMCA000000003100.pkg",
   "PS4 IPTV": "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg",
@@ -72,7 +72,7 @@
   "DuckStation": "https://store.brewology.com/dl/27918/DuckStation-v00.05.pkg",
   "orbis-win": "https://store.brewology.com/dl/20549/IV0000-GLDS10043_00-GLDS100430000000.pkg",
   "GB-JIT": "https://store.brewology.com/dl/19618/PS4-GB-JIT-v01.06.pkg",
-  "NPS64": "https://store.brewology.com/dl/18472/NPS64-by-lTunix-00.75.pkg",
+  "NPS64": "https://store.brewology.com/dl/29786/NPS64-by-lTunix-00.77.pkg",
   "PCPS4": "https://store.brewology.com/dl/28924/PCPS4-launcher-0.5.1.pkg",
   "PPSSPP": "https://store.brewology.com/dl/16632/IV0000-PPSS00001_00-PPSSPPHOMEBREW00.pkg",
   "Flycast": "https://store.brewology.com/dl/16493/IV0000-FLYH00001_00-FLYCAST000000000.pkg",
@@ -180,5 +180,6 @@
   "Mira Project": "https://github.com/OpenOrbis/mira-project",
   "PS4-HEN": "https://github.com/LightningMods/PS4-HEN",
   "FPKGiPLUS-PS4": "https://github.com/jw-notes/FPKGiPLUS-PS4/releases/download/v01.06/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
-  "JkPro": "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg"
+  "JkPro": "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg",
+  "PKG Merger": "https://store.brewology.com/dl/29726/IV0000-PKGM20000_00-PKGMERGER2000000.pkg"
 }
