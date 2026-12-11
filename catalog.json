@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/29904/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30015/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29904/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/30015/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -3203,5 +3203,17 @@
     ],
     "v": "v1.6.9",
     "developer": "noan511ee-dot"
+  },
+  {
+    "n": "sleepless",
+    "c": "Aplicativos",
+    "d": "sleepless is a playtime tracker and game library for jailbroken PS4s. A small background tracker records when each game starts and stops, for every user, and it also picks up time you played earlier from GoldHEN's own play counts. It has six tabs built for the controller: Library, Activity, Trophies, Storage, Export (to Backloggd, HowLongToBeat or Playnite) and Settings. Your history stays after a game is uninstalled. It works with PS4 games, PS1/PS2/PSP classics, RetroArch and homebrew. Nothing is sent online.",
+    "u": "https://store.brewology.com/ps4/sleepless/",
+    "pkg": "https://store.brewology.com/dl/30038/sleepless-1.00.pkg",
+    "versions": [
+      "https://store.brewology.com/dl/30038/sleepless-1.00.pkg"
+    ],
+    "description_source": "Brewology",
+    "image": "https://store.brewology.com/v2/shots/ps4/7869/icon-349127dac322.png"
   }
 ]

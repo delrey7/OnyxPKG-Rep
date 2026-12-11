@@ -8,7 +8,7 @@
   "RommPS": "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg",
   "GMCA (amansingh909)": "https://store.brewology.com/dl/28053/IV0001-GMCA00000_00-GMCA000000003800.pkg",
   "BTAudio4": "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg",
-  "Playtube": "https://store.brewology.com/dl/29904/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+  "Playtube": "https://store.brewology.com/dl/30015/IV0001-PLTB00000_00-PLTB000000100000.pkg",
   "Switchfin": "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg",
   "Playfin": "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg",
   "GMCA": "https://store.brewology.com/dl/19277/IV0001-GMCA00000_00-GMCA000000003100.pkg",
@@ -182,5 +182,6 @@
   "FPKGiPLUS-PS4": "https://github.com/jw-notes/FPKGiPLUS-PS4/releases/download/v01.06/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
   "JkPro": "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg",
   "PKG Merger": "https://store.brewology.com/dl/29726/IV0000-PKGM20000_00-PKGMERGER2000000.pkg",
-  "PBOX-PS4": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v1.6.9/PBOX-NOW-v01.00.pkg"
+  "PBOX-PS4": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v1.6.9/PBOX-NOW-v01.00.pkg",
+  "sleepless": "https://store.brewology.com/dl/30038/sleepless-1.00.pkg"
 }
