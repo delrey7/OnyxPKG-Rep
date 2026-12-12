@@ -12,7 +12,7 @@
   "Switchfin": "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg",
   "Playfin": "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg",
   "GMCA": "https://store.brewology.com/dl/19277/IV0001-GMCA00000_00-GMCA000000003100.pkg",
-  "PS4 IPTV": "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg",
+  "PS4 IPTV": "https://store.brewology.com/dl/30202/V7-Player-Lite-1.0.0.pkg",
   "PS4 Torrent (angeloINTJ)": "https://store.brewology.com/dl/19617/UP0000-BTRC00001_00-0000000000000000.pkg",
   "HearBridge": "https://store.brewology.com/dl/18452/HearBridge-PS4-1.2.0-for-14.xx.pkg",
   "orbisRPC": "https://store.brewology.com/dl/16376/orbisRPC-setup-1.1.pkg",
@@ -183,5 +183,7 @@
   "JkPro": "https://github.com/Salru13/JkPro/releases/download/v1.03/JKPro-1.03-JKPR00001.pkg",
   "PKG Merger": "https://store.brewology.com/dl/29726/IV0000-PKGM20000_00-PKGMERGER2000000.pkg",
   "PBOX-PS4": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v1.6.9/PBOX-NOW-v01.00.pkg",
-  "sleepless": "https://store.brewology.com/dl/30038/sleepless-1.00.pkg"
+  "sleepless": "https://store.brewology.com/dl/30038/sleepless-1.00.pkg",
+  "PS4-IPTV-STREMIO": "https://github.com/realityofai32-stack/PS4-IPTV-STREMIO/releases/download/v1.0.0/V7-Player-Lite-1.0.0.pkg",
+  "ps4upload": "https://github.com/phantomptr/ps4upload/releases/download/v0.0.19/PS4Upload-Minion-0.0.19-ps4.pkg"
 }

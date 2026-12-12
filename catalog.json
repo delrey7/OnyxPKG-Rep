@@ -222,13 +222,13 @@
   {
     "n": "PS4 IPTV",
     "c": "Aplicativos",
-    "d": "| Status | ||---|---|| Hardware-tested | system software 13.02 (GoldHEN), the developer's console. The final hardware round covered: the V7 Player branding, start image and themed loading screen (including the saved accent on the next launch); Home and details; Live TV in-player navigation and channel switching; XMLTV guides; My Playlists in Live TV; USB Local Media; the on-screen and physical keyboards; Search; Continue Watching and Recently Watched; downloads; subtitles and audio tracks; Arabic / RTL subtitles; Xtream, M3U and Stalker sources. || Host-tested / code-reviewed | Jellyfin / Emby and Stremio (against local mock servers), damaged and old data files, network failures of every source type, storage edge cases (missing, empty and denied drives, symlinks, path traversal), XMLTV edge cases (gzip, chunked, time zones, expired and very large guides), log privacy. || Unverified | every firmware other than 13.02; real Jellyfin / Emby servers and real Stremio add-ons on a console; data discs. || Known issue | 13.52: a startup crash was reported for v0.4.0 and is still under investigation. If it affects you, /data/PS4IPTV/logs/ (startup.txt, log.txt, log.prev.txt) helps. |",
+    "d": "V7 Player is a player only: it provides no channels, subscriptions, add-ons, playlists, accounts or content. Add yourown lawful sources. Free software under the GNU GPL version 3; the package contains LICENSE.txt, NOTICE.txt andSOURCE.txt, and the source archive holds this repository, pPlay, every linked library and the build recipes.PlayStation and DualShock are trademarks of Sony Interactive Entertainment Inc. This project is not affiliated with orendorsed by Sony.",
     "u": "https://store.brewology.com/ps4/ps4-iptv/",
-    "pkg": "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg",
+    "pkg": "https://store.brewology.com/dl/30202/V7-Player-Lite-1.0.0.pkg",
     "versions": [
-      "https://store.brewology.com/dl/18480/IV0001-IPTV00002_00-IPTV000020002000.pkg"
+      "https://store.brewology.com/dl/30202/V7-Player-Lite-1.0.0.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ea2c5f6e58b1.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ab1684de74fa.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Reproduz conteúdo de fontes IPTV compatíveis e autorizadas.",
@@ -3215,5 +3215,33 @@
     ],
     "description_source": "Brewology",
     "image": "https://store.brewology.com/v2/shots/ps4/7869/icon-349127dac322.png"
+  },
+  {
+    "n": "PS4-IPTV-STREMIO",
+    "c": "Aplicativos",
+    "d": "V7 Player — Media & streaming for jailbroken PS4. Open-source player for your own Xtream Codes, M3U/M3U8, Stalker/MAG, Jellyfin/Emby and Stremio sources.",
+    "description_source": "GitHub",
+    "u": "https://github.com/realityofai32-stack/PS4-IPTV-STREMIO",
+    "pkg": "https://github.com/realityofai32-stack/PS4-IPTV-STREMIO/releases/download/v1.0.0/V7-Player-Lite-1.0.0.pkg",
+    "versions": [
+      "https://github.com/realityofai32-stack/PS4-IPTV-STREMIO/releases/download/v1.0.0/V7-Player-Lite-1.0.0.pkg"
+    ],
+    "v": "v1.0.0",
+    "developer": "realityofai32-stack"
+  },
+  {
+    "n": "ps4upload",
+    "c": "Aplicativos",
+    "d": "Send games, apps and homebrew to a jailbroken PS4, and manage the console from your computer, phone or browser.",
+    "description_source": "GitHub",
+    "u": "https://github.com/phantomptr/ps4upload",
+    "pkg": "https://github.com/phantomptr/ps4upload/releases/download/v0.0.19/PS4Upload-Minion-0.0.19-ps4.pkg",
+    "versions": [
+      "https://github.com/phantomptr/ps4upload/releases/download/v0.0.19/PS4Upload-Minion-0.0.19-ps4.pkg",
+      "https://github.com/phantomptr/ps4upload/releases/download/v0.0.19/PS4Upload-Play-0.0.19-ps4.pkg",
+      "https://github.com/phantomptr/ps4upload/releases/download/v0.0.19/PS4Upload-Play-0.0.19-ps5.pkg"
+    ],
+    "v": "v0.0.19",
+    "developer": "phantomptr"
   }
 ]
