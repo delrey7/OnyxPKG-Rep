@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/30369/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30488/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30369/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/30488/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -173,9 +173,9 @@
     "c": "Aplicativos",
     "d": "It can also play from WebDAV, HTTP(S), SFTP and FTP sources, added under remotes in its config.json. There are downloads for watching offline, a dashboard for the server's sessions and activity (and library rescans), danmaku through jellyfin-plugin-danmu, and MirrorPlay for picking what to play from your phone. The interface is in 14 languages. Version 0.9.4 added an eBook viewer.",
     "u": "https://store.brewology.com/ps4/switchfin/",
-    "pkg": "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30477/IV0001-SFIN00000_00-SFIN000000100100.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29821/IV0001-SFIN00000_00-SFIN000000100000.pkg"
+      "https://store.brewology.com/dl/30477/IV0001-SFIN00000_00-SFIN000000100100.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/389/icon-476f9d5094eb.png",
     "description_source": "Brewology",
@@ -1272,13 +1272,13 @@
   {
     "n": "PCPS4",
     "c": "Emuladores",
-    "d": "Install the package with GoldHEN's package installer. Each game goes in its own folder in /data/pcps4/games/ with a pcps4.txt that gives its name and its .exe (name=, exe=, arg=, env=). You bring the games. For Minecraft you need your own copy and Java 25, and scripts in the repository's tools/minecraft folder download the official game files. GoldHEN's FTP and klog plugins are used for copying files and reading logs.",
+    "d": "PCPS4 turns a jailbroken PS4 into a PC gaming console. Copy a 64-bit Windows game's folder to /data/pcps4/games/ with GoldHEN's FTP, and it shows up in the PCPS4 library with its own logo. Pick it, press X, and play with your DualShock 4. When you quit, you're back in the library. No setup file needed.",
     "u": "https://store.brewology.com/ps4/pcps4/",
     "pkg": "https://store.brewology.com/dl/28924/PCPS4-launcher-0.5.1.pkg",
     "versions": [
       "https://store.brewology.com/dl/28924/PCPS4-launcher-0.5.1.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/5173/icon-a1a2927d47ff.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/5173/icon-13160f6a0df9.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Projeto para executar jogos de PC compatíveis.",
