@@ -190,9 +190,9 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30644/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29636/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/30644/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
@@ -1527,13 +1527,13 @@
   {
     "n": "PS4SX2",
     "c": "Emuladores",
-    "d": "The emulator menu lets you resume gameplay, adjust internal resolution and aspect ratio, toggle the performance overlay, return to the library, or exit the application.Use Up/Down to select an option, Left/Right to adjust its value, X to confirm, and Circle to resume.3x and 4x are experimental and intended for PS4 Pro. Start with 1x for better performance.File LocationsThe application uses /data/PS4SX2/:",
+    "d": "The emulator menu sets the internal resolution from 1x to 4x, the aspect ratio and a performance overlay. The developer says 3x and 4x are meant for a PS4 Pro and 1x is the place to start. They call 1.00 an alpha: slowdowns, distorted sound, black screens and crashes can happen, especially in cutscenes, full speed isn't promised, and there are no save states, CD discs or disc swapping yet.",
     "u": "https://store.brewology.com/ps4/ps4sx2/",
-    "pkg": "https://store.brewology.com/dl/16504/IV0000-PCSX20007_00-PS4SX2EMU0000001.pkg",
+    "pkg": "https://store.brewology.com/dl/30617/PS4SX2-02.00.pkg",
     "versions": [
-      "https://store.brewology.com/dl/16504/IV0000-PCSX20007_00-PS4SX2EMU0000001.pkg"
+      "https://store.brewology.com/dl/30617/PS4SX2-02.00.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/5129/icon-ecb1bd1e3b40.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/5129/icon-3f31610e7a5e.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Emulador de PlayStation 2.",
