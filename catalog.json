@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/30488/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30573/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30488/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/30573/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -1670,9 +1670,9 @@
     "c": "Ferramentas",
     "d": "Two panes, the PS4 on one side and the server on the other, much like FileZilla. Servers are typed in as addresses with the protocol in front, and the developer's guide gives the format for each. Files copy both ways, and on the PS4 or a USB drive you can manage files, make zips, extract zip, 7z and rar archives, edit small text files and view pictures.",
     "u": "https://store.brewology.com/ps4/ezremote-client/",
-    "pkg": "https://store.brewology.com/dl/28047/ezremote_client.pkg",
+    "pkg": "https://store.brewology.com/dl/30601/ezremote_client.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28047/ezremote_client.pkg"
+      "https://store.brewology.com/dl/30601/ezremote_client.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/383/icon-df543f0f349a.png",
     "description_source": "Brewology",
@@ -3243,5 +3243,32 @@
     ],
     "v": "v0.0.19",
     "developer": "phantomptr"
+  },
+  {
+    "n": "caliza",
+    "c": "Emuladores",
+    "d": "Native PlayStation 2 emulator for PS4, ported from PCSX2.",
+    "description_source": "GitHub",
+    "u": "https://github.com/felipebasurto/caliza",
+    "pkg": "https://github.com/felipebasurto/caliza/releases/download/v0.6.0/caliza-v0.6.0-ps4.pkg",
+    "versions": [
+      "https://github.com/felipebasurto/caliza/releases/download/v0.6.0/caliza-v0.6.0-ps4.pkg"
+    ],
+    "v": "v0.6.0",
+    "developer": "felipebasurto"
+  },
+  {
+    "n": "Angry-Birds-Epic-PS4-PORT",
+    "c": "Aplicativos",
+    "d": "Experimental Angry Birds Epic port for PS4 homebrew (GoldHEN): WindowsLab Unity 2021.3.6f1 player packed as a single PKG and started through the orbis-win runtime. Full port source, overlay, tools and releases.",
+    "description_source": "GitHub",
+    "u": "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT",
+    "pkg": "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg",
+    "versions": [
+      "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg",
+      "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/EpicPort-Setup.pkg"
+    ],
+    "v": "setup-01.03-game-01.02",
+    "developer": "sunnier111"
   }
 ]
