@@ -20,9 +20,9 @@
     "c": "Aplicativos",
     "d": "Downloads resume, can use up to 8 connections, and go to the console or a USB drive. The queue is kept when you close the app. FPKGi+ can install a package once it's downloaded, launch or delete installed titles, and tell you when installed homebrew has a newer release on GitHub. It has two themes, Modern and Retro arcade.",
     "u": "https://store.brewology.com/ps4/fpkgi/",
-    "pkg": "https://store.brewology.com/dl/28974/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+    "pkg": "https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28974/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
+      "https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5566/icon-9a4a5e996b32.png",
     "description_source": "Brewology",
@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/30668/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30797/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30668/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/30797/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -1842,9 +1842,9 @@
     "c": "Ferramentas",
     "d": "VCFG needs GoldHEN's plugin setting switched on. When you open it, it copies its plugins to /data/GoldHEN/plugins/, backs up plugins.ini, leaves your other plugins where they are and adds the games it knows. In the game list, Cross switches frame generation on or off, Triangle opens that game's settings and Square starts it. About 20 seconds into a game, hold L3 + R3 for three seconds to get the in-game menu with an FPS counter, anti-aliasing and sharpening. That button combination can be changed on the app's OVERLAY tab.",
     "u": "https://store.brewology.com/ps4/vcfg/",
-    "pkg": "https://store.brewology.com/dl/11487/VCFG_v2.36.pkg",
+    "pkg": "https://store.brewology.com/dl/30787/VCFG_v2.37.pkg",
     "versions": [
-      "https://store.brewology.com/dl/11487/VCFG_v2.36.pkg"
+      "https://store.brewology.com/dl/30787/VCFG_v2.37.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/450/icon-85961e211130.png",
     "description_source": "Brewology",
