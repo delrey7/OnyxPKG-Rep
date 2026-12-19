@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/30797/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/30888/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30797/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/30888/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -3270,5 +3270,32 @@
     ],
     "v": "setup-01.03-game-01.02",
     "developer": "sunnier111"
+  },
+  {
+    "n": "PS4-Download-Manager",
+    "c": "Aplicativos",
+    "d": "Gerenciador de downloads para PS4 com GoldHEN: baixa, extrai e instala PKGs pelo celular ou PC | PS4 download manager for GoldHEN",
+    "description_source": "GitHub",
+    "u": "https://github.com/kelvinries/PS4-Download-Manager",
+    "pkg": "https://github.com/kelvinries/PS4-Download-Manager/releases/download/v0.16.53/PS4DM-0.16.53.pkg",
+    "versions": [
+      "https://github.com/kelvinries/PS4-Download-Manager/releases/download/v0.16.53/PS4DM-0.16.53.pkg",
+      "https://github.com/kelvinries/PS4-Download-Manager/releases/download/v0.16.53/PS4DM.pkg"
+    ],
+    "v": "v0.16.53",
+    "developer": "kelvinries"
+  },
+  {
+    "n": "xash3d-ps4-port",
+    "c": "Aplicativos",
+    "d": "Native Xash3D engine port for PS4 homebrew project.",
+    "description_source": "GitHub",
+    "u": "https://github.com/Andrewst22/xash3d-ps4-port",
+    "pkg": "https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg",
+    "versions": [
+      "https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg"
+    ],
+    "v": "1.0.0V",
+    "developer": "Andrewst22"
   }
 ]
