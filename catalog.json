@@ -222,11 +222,11 @@
   {
     "n": "PS4 IPTV",
     "c": "Aplicativos",
-    "d": "V7 Player is a player only: it provides no channels, subscriptions, add-ons, playlists, accounts or content. Add yourown lawful sources. Free software under the GNU GPL version 3; the package contains LICENSE.txt, NOTICE.txt andSOURCE.txt, and the source archive holds this repository, pPlay, every linked library and the build recipes.PlayStation and DualShock are trademarks of Sony Interactive Entertainment Inc. This project is not affiliated with orendorsed by Sony.",
+    "d": "| Soundtrack | In 1.1.0 (Lite and Premium) || --- | --- || Dolby Digital, Dolby Digital Plus | Decoded and mixed to stereo || Dolby Digital Plus with Dolby Atmos | The full 5.1 mix in stereo (two Dolby test tracks passed on a PS4) || Dolby TrueHD | Mixed to stereo (TrueHD 5.1 passed on a PS4, in sync with the picture) || DTS, DTS-HD Master Audio | Decoded and mixed to stereo |",
     "u": "https://store.brewology.com/ps4/ps4-iptv/",
-    "pkg": "https://store.brewology.com/dl/30202/V7-Player-Lite-1.0.0.pkg",
+    "pkg": "https://store.brewology.com/dl/31039/V7-Player-Lite-1.1.0.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30202/V7-Player-Lite-1.0.0.pkg"
+      "https://store.brewology.com/dl/31039/V7-Player-Lite-1.1.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ab1684de74fa.png",
     "description_source": "Brewology",
@@ -308,11 +308,11 @@
   {
     "n": "Librarian",
     "c": "Aplicativos",
-    "d": "| File | ||---|---|| IV0000-LIBR00001_00-LIBRARIANPS40000.pkg | The PS4 package || librarian-01.00-source.tar.gz | Librarian's source || mupdf-1.24.11-source.tar.gz | The unmodified MuPDF release the package includes || openorbis-modules-source.tar.gz | Sources of the OpenOrbis modules in the package || SHA256SUMS | Checksums of the files above |",
+    "d": "| File | ||---|---|| IV0000-LIBR00001_00-LIBRARIANPS40000.pkg | The PS4 package || librarian-01.01-source.tar.gz | Librarian's source || mupdf-1.24.11-source.tar.gz | The unmodified MuPDF release the package includes || openorbis-modules-source.tar.gz | Sources of the OpenOrbis modules in the package || SHA256SUMS | Checksums of the files above |",
     "u": "https://store.brewology.com/ps4/librarian/",
-    "pkg": "https://store.brewology.com/dl/15934/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg",
+    "pkg": "https://store.brewology.com/dl/31007/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/15934/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg"
+      "https://store.brewology.com/dl/31007/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5036/icon-8bf6e2091a12.png",
     "description_source": "Brewology",
