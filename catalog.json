@@ -137,11 +137,11 @@
   {
     "n": "BTAudio4",
     "c": "Aplicativos",
-    "d": "Payload (.bin): download BTAudio4-2.0.1.bin under Files, then send it from a computer on the same network to your PS4's payload loader, such as GoldHEN's BinLoader on port 9090. A payload sender does it, or nc <PS4 address> 9090 < BTAudio4-2.0.1.bin.",
+    "d": "Payload (.bin): download BTAudio4-3.0.0.bin under Files, then send it from a computer on the same network to your PS4's payload loader, such as GoldHEN's BinLoader on port 9090. A payload sender does it, or nc <PS4 address> 9090 < BTAudio4-3.0.0.bin.",
     "u": "https://store.brewology.com/ps4/btaudio4/",
-    "pkg": "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg",
+    "pkg": "https://store.brewology.com/dl/31118/BTAudio4-3.0.0.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29551/BTAudio4-2.0.1.pkg"
+      "https://store.brewology.com/dl/31118/BTAudio4-3.0.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5116/icon-dd4db9dcada5.png",
     "description_source": "Brewology",
@@ -156,9 +156,9 @@
     "c": "Aplicativos",
     "d": "Watches YouTube on a PS4 with GoldHEN, made for the controller. It plays videos up to 1080p and live streams, with chapters, subtitles and Shorts played upright. Search takes suggestions and filters, and a pasted YouTube link plays straight away.",
     "u": "https://store.brewology.com/ps4/playtube/",
-    "pkg": "https://store.brewology.com/dl/30888/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/31133/IV0001-PLTB00000_00-PLTB000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30888/IV0001-PLTB00000_00-PLTB000000100000.pkg"
+      "https://store.brewology.com/dl/31133/IV0001-PLTB00000_00-PLTB000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5039/icon-504b095b0e7b.png",
     "description_source": "Brewology",
@@ -222,11 +222,11 @@
   {
     "n": "PS4 IPTV",
     "c": "Aplicativos",
-    "d": "| Soundtrack | In 1.1.0 (Lite and Premium) || --- | --- || Dolby Digital, Dolby Digital Plus | Decoded and mixed to stereo || Dolby Digital Plus with Dolby Atmos | The full 5.1 mix in stereo (two Dolby test tracks passed on a PS4) || Dolby TrueHD | Mixed to stereo (TrueHD 5.1 passed on a PS4, in sync with the picture) || DTS, DTS-HD Master Audio | Decoded and mixed to stereo |",
+    "d": "1.1.0's new video engine draws the interface on the PS4's graphics processor. At startup it asked the same safety rule that decides whether Motion Smoothing and Picture Restoration may use the graphics processor. Before a console passes V7's own graphics check, that rule allows only the console V7 was developed on. So on every other console the interface itself was refused and V7 closed in under a second, before its automatic graphics check could run.",
     "u": "https://store.brewology.com/ps4/ps4-iptv/",
-    "pkg": "https://store.brewology.com/dl/31039/V7-Player-Lite-1.1.0.pkg",
+    "pkg": "https://store.brewology.com/dl/31048/V7-Player-Lite-1.1.1.pkg",
     "versions": [
-      "https://store.brewology.com/dl/31039/V7-Player-Lite-1.1.0.pkg"
+      "https://store.brewology.com/dl/31048/V7-Player-Lite-1.1.1.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ab1684de74fa.png",
     "description_source": "Brewology",
@@ -3297,5 +3297,18 @@
     ],
     "v": "1.0.0V",
     "developer": "Andrewst22"
+  },
+  {
+    "n": "pornhub-ps4",
+    "c": "Aplicativos",
+    "d": "Native C++17 Pornhub homebrew client for PlayStation 4 (6-core Jaguar pipeline, Piglet OpenGL ES 2.0, HLS MPEG-TS & fMP4)",
+    "description_source": "GitHub",
+    "u": "https://github.com/NichlasEk/pornhub-ps4",
+    "pkg": "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.0.0/IV0001-PHUB00002_00-PHUB000020100000.pkg",
+    "versions": [
+      "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.0.0/IV0001-PHUB00002_00-PHUB000020100000.pkg"
+    ],
+    "v": "v1.0.0",
+    "developer": "NichlasEk"
   }
 ]
