@@ -1,6 +1,6 @@
 {
   "Kick IPTV": "https://gofile.io/d/DzcZ6A4S",
-  "FPKGi+": "https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+  "FPKGi+": "https://store.brewology.com/dl/31227/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
   "Moonlight MP": "https://store.brewology.com/dl/28668/moonlight-mp-ps4_3.42.pkg",
   "ORBIT": "https://store.brewology.com/dl/29267/ORBIT-PS4-1.5.1.pkg",
   "jtplay": "https://store.brewology.com/dl/29595/jtplay-v1.00.pkg",
@@ -96,7 +96,7 @@
   "PS4-P8": "https://store.brewology.com/dl/16579/ps4-p8.pkg",
   "YT AdBlock + SponsorBlock Installer": "https://store.brewology.com/dl/28519/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg",
   "Plugins Manager": "https://store.brewology.com/dl/30309/plugins.manager.pkg",
-  "ezRemote Client": "https://store.brewology.com/dl/30601/ezremote_client.pkg",
+  "ezRemote Client": "https://store.brewology.com/dl/31264/ezremote_client.pkg",
   "PS MTP Explorer": "https://github.com/nueex/ps-mtp-explorer/releases/download/v3.0/PS-MTP-Explorer-3.0.pkg",
   "Remote Package Installer NextGen": "https://store.brewology.com/dl/19282/RemotePkgInstallerNextGen-0.0.10.pkg",
   "OrbisKit": "https://store.brewology.com/dl/18508/OrbisKit-v1.04.pkg",
@@ -190,5 +190,8 @@
   "Angry-Birds-Epic-PS4-PORT": "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg",
   "PS4-Download-Manager": "https://github.com/kelvinries/PS4-Download-Manager/releases/download/v0.16.53/PS4DM-0.16.53.pkg",
   "xash3d-ps4-port": "https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg",
-  "pornhub-ps4": "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.0.0/IV0001-PHUB00002_00-PHUB000020100000.pkg"
+  "pornhub-ps4": "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.0.0/IV0001-PHUB00002_00-PHUB000020100000.pkg",
+  "SaveVault": "https://store.brewology.com/dl/30680/IV0000-SAVV00001_00-SAVEVAULT0000000_brewology_com.pkg",
+  "KODI-for-PS4": "https://github.com/washaka81/KODI-for-PS4/releases/download/v0.1.7-alpha-1/kodi-ps4-0.1.7-alpha-1.pkg",
+  "OpenBOR-Orbis": "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg"
 }

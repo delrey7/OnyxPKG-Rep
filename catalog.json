@@ -20,9 +20,9 @@
     "c": "Aplicativos",
     "d": "Downloads resume, can use up to 8 connections, and go to the console or a USB drive. The queue is kept when you close the app. FPKGi+ can install a package once it's downloaded, launch or delete installed titles, and tell you when installed homebrew has a newer release on GitHub. It has two themes, Modern and Retro arcade.",
     "u": "https://store.brewology.com/ps4/fpkgi/",
-    "pkg": "https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
+    "pkg": "https://store.brewology.com/dl/31227/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
+      "https://store.brewology.com/dl/31227/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5566/icon-9a4a5e996b32.png",
     "description_source": "Brewology",
@@ -1670,9 +1670,9 @@
     "c": "Ferramentas",
     "d": "Two panes, the PS4 on one side and the server on the other, much like FileZilla. Servers are typed in as addresses with the protocol in front, and the developer's guide gives the format for each. Files copy both ways, and on the PS4 or a USB drive you can manage files, make zips, extract zip, 7z and rar archives, edit small text files and view pictures.",
     "u": "https://store.brewology.com/ps4/ezremote-client/",
-    "pkg": "https://store.brewology.com/dl/30601/ezremote_client.pkg",
+    "pkg": "https://store.brewology.com/dl/31264/ezremote_client.pkg",
     "versions": [
-      "https://store.brewology.com/dl/30601/ezremote_client.pkg"
+      "https://store.brewology.com/dl/31264/ezremote_client.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/383/icon-df543f0f349a.png",
     "description_source": "Brewology",
@@ -3310,5 +3310,43 @@
     ],
     "v": "v1.0.0",
     "developer": "NichlasEk"
+  },
+  {
+    "n": "SaveVault",
+    "c": "Aplicativos",
+    "d": "To keep the SaveVault Cloud server running free of charge for all users, this release introduces support options and ad placements. If you would like to support hosting costs or promote your website, social media channels, or services directly to the PS4 homebrew community, check the sponsor section inside the app or reach out to claim an ad slot.",
+    "u": "https://store.brewology.com/ps4/savevault-ps4/",
+    "pkg": "https://store.brewology.com/dl/30680/IV0000-SAVV00001_00-SAVEVAULT0000000_brewology_com.pkg",
+    "versions": [
+      "https://store.brewology.com/dl/30680/IV0000-SAVV00001_00-SAVEVAULT0000000_brewology_com.pkg"
+    ],
+    "description_source": "Brewology",
+    "image": "https://store.brewology.com/v2/shots/ps4/7856/icon-5c04ed19ad62.png"
+  },
+  {
+    "n": "KODI-for-PS4",
+    "c": "Aplicativos",
+    "d": "Run KODI on the PS4 XMB, I love homebrew!",
+    "description_source": "GitHub",
+    "u": "https://github.com/washaka81/KODI-for-PS4",
+    "pkg": "https://github.com/washaka81/KODI-for-PS4/releases/download/v0.1.7-alpha-1/kodi-ps4-0.1.7-alpha-1.pkg",
+    "versions": [
+      "https://github.com/washaka81/KODI-for-PS4/releases/download/v0.1.7-alpha-1/kodi-ps4-0.1.7-alpha-1.pkg"
+    ],
+    "v": "v0.1.7-alpha-1",
+    "developer": "washaka81"
+  },
+  {
+    "n": "OpenBOR-Orbis",
+    "c": "Aplicativos",
+    "d": "Portage d'OpenBOR (moteur libre de beat'em up) pour PS4 en homebrew. À notre connaissance le premier. Aucun jeu fourni.",
+    "description_source": "GitHub",
+    "u": "https://github.com/PapaGeekLab/OpenBOR-Orbis",
+    "pkg": "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg",
+    "versions": [
+      "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg"
+    ],
+    "v": "v01.00",
+    "developer": "PapaGeekLab"
   }
 ]
