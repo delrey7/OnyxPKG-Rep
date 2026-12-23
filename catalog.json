@@ -1808,9 +1808,9 @@
     "c": "Ferramentas",
     "d": "Start the app once and it writes /data/p2f/config.ini. Edit that over FTP with the server's address (http or https), a token made on the server, and the folder to save into, then start the app again. A certificate from Let's Encrypt or another public CA works as it is. For a private CA or a self-signed certificate, put the PEM file on the PS4 and give its path as ca. If the server's name only exists on your own network or VPN, set dns to a DNS server that knows it. HTTPS needs the PS4's clock to be right.",
     "u": "https://store.brewology.com/ps4/p2ps/",
-    "pkg": "https://store.brewology.com/dl/16519/p2f-ps4-v1.03.pkg",
+    "pkg": "https://store.brewology.com/dl/31456/p2f-ps4-v1.05.pkg",
     "versions": [
-      "https://store.brewology.com/dl/16519/p2f-ps4-v1.03.pkg"
+      "https://store.brewology.com/dl/31456/p2f-ps4-v1.05.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5137/icon-174eea0ff88b.png",
     "description_source": "Brewology",
@@ -3347,6 +3347,19 @@
       "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg"
     ],
     "v": "v01.00",
+    "developer": "PapaGeekLab"
+  },
+  {
+    "n": "Disc2Play-Orbis",
+    "c": "Aplicativos",
+    "d": "Joue tes disques PS1 originaux avec un lecteur CD USB, pour PS4 en homebrew (GoldHEN). Émulateur PCSX ReARMed. Aucun jeu ni BIOS fourni.",
+    "description_source": "GitHub",
+    "u": "https://github.com/PapaGeekLab/Disc2Play-Orbis",
+    "pkg": "https://github.com/PapaGeekLab/Disc2Play-Orbis/releases/download/v01.05/Disc2Play-v01.05.pkg",
+    "versions": [
+      "https://github.com/PapaGeekLab/Disc2Play-Orbis/releases/download/v01.05/Disc2Play-v01.05.pkg"
+    ],
+    "v": "v01.05",
     "developer": "PapaGeekLab"
   }
 ]
