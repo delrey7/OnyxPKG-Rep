@@ -293,9 +293,9 @@
     "c": "Aplicativos",
     "d": "You need a WLED controller with its LED strip on the same network, and GoldHEN's plugin loader switched on (Plugin Settings in the GoldHEN menu). GoldHEN won't change that while an app is open, so do it before opening the companion app. In the app, the main button on Home installs, updates or enables the plugin, whichever is needed. Under Set up, enter the WLED controller's IP address (a number, not a name, with port 4048 by default) and the strip's layout: LEDs per edge, start corner, direction and colour order. Test Strip lights the strip from the app so you can sort out the wiring first. After that there's nothing else to open: the plugin starts on its own when a game does.",
     "u": "https://store.brewology.com/ps4/ps4-ambilight/",
-    "pkg": "https://store.brewology.com/dl/16098/ps4-ambilight-app.pkg",
+    "pkg": "https://store.brewology.com/dl/31839/ps4-ambilight-app.pkg",
     "versions": [
-      "https://store.brewology.com/dl/16098/ps4-ambilight-app.pkg"
+      "https://store.brewology.com/dl/31839/ps4-ambilight-app.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/451/icon-f343bc0a20d3.png",
     "description_source": "Brewology",
@@ -1636,9 +1636,9 @@
     "c": "Ferramentas",
     "d": "The app downloads the newest plugin from the developer's GitHub releases, or uses the copy inside the package if that fails, puts it in place and adds it to GoldHEN's plugins.ini. Pick any of SponsorBlock's 12 categories and the skip mode, and they're saved to /data/youtube/config.json. From version 01.01 it also looks for new versions of itself and can update.",
     "u": "https://store.brewology.com/ps4/yt-adblock-sponsorblock-installer/",
-    "pkg": "https://store.brewology.com/dl/28519/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg",
+    "pkg": "https://store.brewology.com/dl/31919/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg",
     "versions": [
-      "https://store.brewology.com/dl/28519/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg"
+      "https://store.brewology.com/dl/31919/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5118/icon-27a5fcbb3a22.png",
     "description_source": "Brewology",
@@ -1825,9 +1825,9 @@
     "c": "Ferramentas",
     "d": "Install the companion app and open it once. It puts the payload in place and adds it to GoldHEN's AutoRun list, so after a restart with GoldHEN you get a \"OneFamily Daemon Active\" notification. Back in the app you can calibrate stick drift: it watches the sticks at rest for about three seconds and sets the dead zone to match. There's also a rumble test, button remapping for generic HID pads, and settings for dead zones, trigger thresholds, swapping bumpers with triggers and the Switch button layout. Everything is kept in /data/onefamily/.",
     "u": "https://store.brewology.com/ps4/onefamily/",
-    "pkg": "https://store.brewology.com/dl/14284/onefamily_companion.pkg",
+    "pkg": "https://store.brewology.com/dl/31726/onefamily_companion.pkg",
     "versions": [
-      "https://store.brewology.com/dl/14284/onefamily_companion.pkg"
+      "https://store.brewology.com/dl/31726/onefamily_companion.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/447/icon-e2ef3f05d4b8.png",
     "description_source": "Brewology",
@@ -1893,9 +1893,9 @@
     "c": "Ferramentas",
     "d": "It also looks after memory card images from older consoles: PS1 and PS2 virtual memory cards and Dreamcast VMU images, and single saves can be imported into them or exported out. It finds Resonance's Dreamcast memory cards in /data/Resonance/data/ on its own.",
     "u": "https://store.brewology.com/ps4/apollo-save-tool/",
-    "pkg": "https://store.brewology.com/dl/5906/IV0000-APOL00004_00-APOLLO0000000PS4.pkg",
+    "pkg": "https://store.brewology.com/dl/31872/IV0000-APOL00004_00-APOLLO0000000PS4.pkg",
     "versions": [
-      "https://store.brewology.com/dl/5906/IV0000-APOL00004_00-APOLLO0000000PS4.pkg"
+      "https://store.brewology.com/dl/31872/IV0000-APOL00004_00-APOLLO0000000PS4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/380/icon-ddbd9b0b9724.png",
     "description_source": "Brewology",
@@ -1976,13 +1976,13 @@
   {
     "n": "STORM",
     "c": "Ferramentas",
-    "d": "Send it packages from another device on the network and it hands them to the console's background download service, so installs keep going when you leave the app. Before queueing one it looks at free space and refuses a package that won't fit.",
+    "d": "Релиз 2.1.1 - Комплексное исправление интерфейса, локализации, сетевого стека HTTP, прогресса BGFT, стабильности и производительности 60 FPS для PlayStation 4: синтез векторных глифов △/□/○, перевод всех статусов (ПАУЗА, ОСТАНОВЛЕНО, НА USB, НА ПК, X - УСТАНОВИТЬ, X - В ОЧЕРЕДЬ, ПО, КБ/МБ/ГБ), переименование колонки в СТАТУС, корректный netPoolId в sceHttpInit, таймауты и проверка HTTP-кодов, фикс перепутанных полей прогресса BGFT, защита от зависаний, фоновый поток телеметрии и USB-сканирования, чистый выход по OPTIONS и автоочистка временных файлов.",
     "u": "https://store.brewology.com/ps4/storm/",
-    "pkg": "https://store.brewology.com/dl/6352/STORM_PS4_PKG_INSTALLER_1.60.pkg",
+    "pkg": "https://store.brewology.com/dl/31916/STORM_PS4_PKG_INSTALLER_2.1.1.pkg",
     "versions": [
-      "https://store.brewology.com/dl/6352/STORM_PS4_PKG_INSTALLER_1.60.pkg"
+      "https://store.brewology.com/dl/31916/STORM_PS4_PKG_INSTALLER_2.1.1.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/432/icon-c175327fc169.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/432/icon-1bee2ff005f9.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Recebe pacotes pela rede e gerencia downloads em segundo plano.",
