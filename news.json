@@ -24,7 +24,6 @@
   "https://github.com/felipebasurto/Lodestar-PS4/releases/download/v3.1.1/lodestar-panel.pkg": "2026-12-02",
   "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.06/TPSLauncher-02.06.pkg": "2026-12-02",
   "https://store.brewology.com/dl/29267/ORBIT-PS4-1.5.1.pkg": "2026-12-04",
-  "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg": "2026-12-04",
   "https://store.brewology.com/dl/28548/ps4-stream-1080p.elf": "2026-12-04",
   "https://store.brewology.com/dl/6231/db-rebuilder-v0.2-installer.elf": "2026-12-04",
   "https://github.com/laroping/ps4hub/releases": "2026-12-04",
@@ -56,13 +55,11 @@
   "https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg": "2026-12-19",
   "https://store.brewology.com/dl/31007/IV0000-LIBR00001_00-LIBRARIANPS40000.pkg": "2026-12-20",
   "https://store.brewology.com/dl/31118/BTAudio4-3.0.0.pkg": "2026-12-21",
-  "https://store.brewology.com/dl/31048/V7-Player-Lite-1.1.1.pkg": "2026-12-21",
   "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.0.0/IV0001-PHUB00002_00-PHUB000020100000.pkg": "2026-12-21",
   "https://store.brewology.com/dl/31227/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg": "2026-12-22",
   "https://store.brewology.com/dl/30680/IV0000-SAVV00001_00-SAVEVAULT0000000_brewology_com.pkg": "2026-12-22",
   "https://github.com/washaka81/KODI-for-PS4/releases/download/v0.1.7-alpha-1/kodi-ps4-0.1.7-alpha-1.pkg": "2026-12-22",
   "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg": "2026-12-22",
-  "https://store.brewology.com/dl/31456/p2f-ps4-v1.05.pkg": "2026-12-23",
   "https://github.com/PapaGeekLab/Disc2Play-Orbis/releases/download/v01.05/Disc2Play-v01.05.pkg": "2026-12-23",
   "https://store.brewology.com/dl/31539/IV0001-PLTB00000_00-PLTB000000100000.pkg": "2026-12-24",
   "https://store.brewology.com/dl/31587/ezremote_client.pkg": "2026-12-24",
@@ -70,5 +67,10 @@
   "https://store.brewology.com/dl/31919/IV0000-SBCK00001_00-SPONSORBLOCKCF01.pkg": "2026-12-25",
   "https://store.brewology.com/dl/31726/onefamily_companion.pkg": "2026-12-25",
   "https://store.brewology.com/dl/31872/IV0000-APOL00004_00-APOLLO0000000PS4.pkg": "2026-12-25",
-  "https://store.brewology.com/dl/31916/STORM_PS4_PKG_INSTALLER_2.1.1.pkg": "2026-12-25"
+  "https://store.brewology.com/dl/32039/romm-sync-ps4.pkg": "2026-12-26",
+  "https://store.brewology.com/dl/32083/V7-Player-Lite-1.2.0.pkg": "2026-12-26",
+  "https://store.brewology.com/dl/32127/p2f-ps4-v1.06.pkg": "2026-12-26",
+  "https://store.brewology.com/dl/32009/STORM_PS4_PKG_INSTALLER_2.1.2.pkg": "2026-12-26",
+  "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg": "2026-12-26",
+  "https://github.com/PapaGeekLab/GPUScreen-Orbis/releases/download/v1.0/GPUScreen-SNES-v1.0.pkg": "2026-12-26"
 }

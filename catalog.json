@@ -105,9 +105,9 @@
     "c": "Aplicativos",
     "d": "There are presets for RetroArch, pSNES, pNES, pGEN, pGBA, pFBN, mGBA, SNESUI, EmuSuNi, NPS64, DolphinPS4, Resonance and PS4SX2, and the folders for each platform can be set by hand. The setup connects to the server, has you approve the console in RomM with a QR code or a code, and shows what the first sync will do. Back up your emulator save folders first. An activity log shows what synced, and conflicts can be settled and older versions restored in the app or on the web page. A server behind a client certificate works too: add the .p12 file during setup.",
     "u": "https://store.brewology.com/ps4/rommps/",
-    "pkg": "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg",
+    "pkg": "https://store.brewology.com/dl/32039/romm-sync-ps4.pkg",
     "versions": [
-      "https://store.brewology.com/dl/29195/romm-sync-ps4.pkg"
+      "https://store.brewology.com/dl/32039/romm-sync-ps4.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5594/icon-2b619e4119f7.png",
     "description_source": "Brewology",
@@ -222,11 +222,11 @@
   {
     "n": "PS4 IPTV",
     "c": "Aplicativos",
-    "d": "1.1.0's new video engine draws the interface on the PS4's graphics processor. At startup it asked the same safety rule that decides whether Motion Smoothing and Picture Restoration may use the graphics processor. Before a console passes V7's own graphics check, that rule allows only the console V7 was developed on. So on every other console the interface itself was refused and V7 closed in under a second, before its automatic graphics check could run.",
+    "d": "The author lists some limits in this version. Streams on HTTPS addresses won't play, only plain HTTP ones. There's no programme guide, recording or timeshift. Video is decoded in software, so very high bitrates or 4K can stutter. Menus are in English or Turkish. Everything it saves, passwords included, stays in /data/PS4IPTV/ on the console.",
     "u": "https://store.brewology.com/ps4/ps4-iptv/",
-    "pkg": "https://store.brewology.com/dl/31048/V7-Player-Lite-1.1.1.pkg",
+    "pkg": "https://store.brewology.com/dl/32083/V7-Player-Lite-1.2.0.pkg",
     "versions": [
-      "https://store.brewology.com/dl/31048/V7-Player-Lite-1.1.1.pkg"
+      "https://store.brewology.com/dl/32083/V7-Player-Lite-1.2.0.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/431/icon-ab1684de74fa.png",
     "description_source": "Brewology",
@@ -1808,9 +1808,9 @@
     "c": "Ferramentas",
     "d": "Start the app once and it writes /data/p2f/config.ini. Edit that over FTP with the server's address (http or https), a token made on the server, and the folder to save into, then start the app again. A certificate from Let's Encrypt or another public CA works as it is. For a private CA or a self-signed certificate, put the PEM file on the PS4 and give its path as ca. If the server's name only exists on your own network or VPN, set dns to a DNS server that knows it. HTTPS needs the PS4's clock to be right.",
     "u": "https://store.brewology.com/ps4/p2ps/",
-    "pkg": "https://store.brewology.com/dl/31456/p2f-ps4-v1.05.pkg",
+    "pkg": "https://store.brewology.com/dl/32127/p2f-ps4-v1.06.pkg",
     "versions": [
-      "https://store.brewology.com/dl/31456/p2f-ps4-v1.05.pkg"
+      "https://store.brewology.com/dl/32127/p2f-ps4-v1.06.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5137/icon-174eea0ff88b.png",
     "description_source": "Brewology",
@@ -1976,11 +1976,11 @@
   {
     "n": "STORM",
     "c": "Ferramentas",
-    "d": "Релиз 2.1.1 - Комплексное исправление интерфейса, локализации, сетевого стека HTTP, прогресса BGFT, стабильности и производительности 60 FPS для PlayStation 4: синтез векторных глифов △/□/○, перевод всех статусов (ПАУЗА, ОСТАНОВЛЕНО, НА USB, НА ПК, X - УСТАНОВИТЬ, X - В ОЧЕРЕДЬ, ПО, КБ/МБ/ГБ), переименование колонки в СТАТУС, корректный netPoolId в sceHttpInit, таймауты и проверка HTTP-кодов, фикс перепутанных полей прогресса BGFT, защита от зависаний, фоновый поток телеметрии и USB-сканирования, чистый выход по OPTIONS и автоочистка временных файлов.",
+    "d": "Релиз 2.1.2 - Модульный рефакторинг рендеринга таблиц и вкладок (вынесено в include/UiRenderer.h и source/UiRenderer.cpp), обновление системы сборки Makefile и актуализация идентификаторов версии 2.1.2 во всех сетевых заголовках, JSON-ответах и локализации интерфейса.",
     "u": "https://store.brewology.com/ps4/storm/",
-    "pkg": "https://store.brewology.com/dl/31916/STORM_PS4_PKG_INSTALLER_2.1.1.pkg",
+    "pkg": "https://store.brewology.com/dl/32009/STORM_PS4_PKG_INSTALLER_2.1.2.pkg",
     "versions": [
-      "https://store.brewology.com/dl/31916/STORM_PS4_PKG_INSTALLER_2.1.1.pkg"
+      "https://store.brewology.com/dl/32009/STORM_PS4_PKG_INSTALLER_2.1.2.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/432/icon-1bee2ff005f9.png",
     "description_source": "Brewology",
@@ -3360,6 +3360,32 @@
       "https://github.com/PapaGeekLab/Disc2Play-Orbis/releases/download/v01.05/Disc2Play-v01.05.pkg"
     ],
     "v": "v01.05",
+    "developer": "PapaGeekLab"
+  },
+  {
+    "n": "Comando-Orbis",
+    "c": "Aplicativos",
+    "d": "Télécommande réseau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. Réseau de la maison seulement.",
+    "description_source": "GitHub",
+    "u": "https://github.com/PapaGeekLab/Comando-Orbis",
+    "pkg": "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg",
+    "versions": [
+      "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg"
+    ],
+    "v": "v01.03",
+    "developer": "PapaGeekLab"
+  },
+  {
+    "n": "GPUScreen-Orbis",
+    "c": "Aplicativos",
+    "d": "Émulateur Super Nintendo (Snes9x) pour homebrew PS4 : l'image est agrandie et filtrée par la puce graphique (Vulkan, Mesa RADV), 4 filtres dont CRT. Gratuit, non commercial, aucun jeu fourni.",
+    "description_source": "GitHub",
+    "u": "https://github.com/PapaGeekLab/GPUScreen-Orbis",
+    "pkg": "https://github.com/PapaGeekLab/GPUScreen-Orbis/releases/download/v1.0/GPUScreen-SNES-v1.0.pkg",
+    "versions": [
+      "https://github.com/PapaGeekLab/GPUScreen-Orbis/releases/download/v1.0/GPUScreen-SNES-v1.0.pkg"
+    ],
+    "v": "v1.0",
     "developer": "PapaGeekLab"
   }
 ]
