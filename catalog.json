@@ -461,13 +461,13 @@
   {
     "n": "Scratch Everywhere",
     "c": "Aplicativos",
-    "d": "A Scratch runtime written in C++, with builds for a long list of consoles and computers. No projects are included. Download them from the Scratch website and put them on the console. The developers point to ScratchBox for projects that run well on it.",
+    "d": "After countless requests, we've finally added support for JS (TurboWarp)extensions! Sadly they have 2 major limitations: they can't use the DOM, andthey can't use (much of) scratch-render. This means extensions like Pen+ orSimple3D do not and may not work in the future. There are some future plans toimplement some patched extensions, but don't expect that until around Release2.1.",
     "u": "https://store.brewology.com/ps4/scratch-everywhere/",
-    "pkg": "https://store.brewology.com/dl/11494/scratch-ps4.pkg",
+    "pkg": "https://store.brewology.com/dl/32394/scratch-ps4.pkg",
     "versions": [
-      "https://store.brewology.com/dl/11494/scratch-ps4.pkg"
+      "https://store.brewology.com/dl/32394/scratch-ps4.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/435/icon-7d1222eb11f7.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/435/icon-b70ca1035e23.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Executa projetos Scratch no console.",
@@ -1976,7 +1976,7 @@
   {
     "n": "STORM",
     "c": "Ferramentas",
-    "d": "Релиз 2.1.4 - Переход нативного 1080p 60 FPS интерфейса PlayStation 4 на утвержденный дизайн STORM HYPER VELVET 2.0.0 и устранение критических дефектов по итогам полного аудита совета STORM TEAM v7.0: мьютекс-сериализация InstallLocalPkg, полная очистка видеопамяти и проверка sceVideoOutRegisterBuffers, резервирование закрывающих скобок JSON, удаление wildcard CORS и строгий JSON-парсер, тонкая 1px огранка панелей, гармоничные плашки статусов с белым текстом #ffffff, жирные заголовки и удаление сокращений во всех 16 локализациях.",
+    "d": "| Файл | Размер | SHA-256 || --- | --- | --- || SHA256SUMS.txt | 100 Б | 9C5B3F1A39540F87C383EADBB22DD2F9350A98355C17AF78CDAA82411429F066 || STORM_PS4_PKG_INSTALLER_2.1.4.pkg | 7.31 МБ | E3FD5496B74A9C8634A51A92906F5B3F0240E0C169C2C206EAD7F9DAB1EF56A3 |",
     "u": "https://store.brewology.com/ps4/storm/",
     "pkg": "https://store.brewology.com/dl/32244/STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
     "versions": [
@@ -3401,5 +3401,18 @@
     ],
     "description_source": "Brewology",
     "image": "https://store.brewology.com/v2/shots/ps4/8104/icon-7c5de098a5f8.png"
+  },
+  {
+    "n": "PS4-120Hz-Unlock",
+    "c": "Jogos homebrew",
+    "d": "Per-game 1920x1080 @ 120 Hz output + rock-steady 40 fps cap for PS4 (GoldHEN plugin + settings app)",
+    "description_source": "GitHub",
+    "u": "https://github.com/i-snake-z/PS4-120Hz-Unlock",
+    "pkg": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.4/IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
+    "versions": [
+      "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.4/IV0000-HZCF00001_00-HZ120CFG00000000.pkg"
+    ],
+    "v": "v1.0.4",
+    "developer": "i-snake-z"
   }
 ]

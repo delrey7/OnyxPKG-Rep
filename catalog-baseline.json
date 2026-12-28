@@ -26,7 +26,7 @@
   "Moonlight PS4 Pro": "https://store.brewology.com/dl/16595/Moonlight-1.3.13.pkg",
   "PS4 Torrent": "https://store.brewology.com/dl/11593/IV0000-BREW00088_00-PS4TC00000000000.pkg",
   "PS4 AirPlay": "https://store.brewology.com/dl/16563/PS4-AirPlay-1.12-RC13.pkg",
-  "Scratch Everywhere": "https://store.brewology.com/dl/11494/scratch-ps4.pkg",
+  "Scratch Everywhere": "https://store.brewology.com/dl/32394/scratch-ps4.pkg",
   "SysDVR client": "https://store.brewology.com/dl/5901/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg",
   "Moonlight (sunian19)": "https://store.brewology.com/dl/16562/Moonlight-1.2.8.pkg",
   "Stremio PS4": "https://store.brewology.com/dl/16573/stremio-ps4-1.1.0.pkg",
@@ -197,5 +197,6 @@
   "Disc2Play-Orbis": "https://github.com/PapaGeekLab/Disc2Play-Orbis/releases/download/v01.05/Disc2Play-v01.05.pkg",
   "Comando-Orbis": "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg",
   "GPUScreen-Orbis": "https://github.com/PapaGeekLab/GPUScreen-Orbis/releases/download/v1.0/GPUScreen-SNES-v1.0.pkg",
-  "Fournaise": "https://store.brewology.com/dl/32206/stresstest-fat.pkg"
+  "Fournaise": "https://store.brewology.com/dl/32206/stresstest-fat.pkg",
+  "PS4-120Hz-Unlock": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.4/IV0000-HZCF00001_00-HZ120CFG00000000.pkg"
 }
