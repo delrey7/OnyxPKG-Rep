@@ -190,9 +190,9 @@
     "c": "Aplicativos",
     "d": "H.264, HEVC, VP9 and AV1 video up to 1080p plays directly, and anything else is transcoded by the server. There's audio and subtitle track choice, resume, intro and credits skipping and next episode. Music has albums, artists, playlists, shuffle, repeat and a queue that keeps going while you browse. Live TV has a programme guide, and recordings can be scheduled and cancelled from the console.",
     "u": "https://store.brewology.com/ps4/playfin/",
-    "pkg": "https://store.brewology.com/dl/32989/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+    "pkg": "https://store.brewology.com/dl/33115/IV0001-PLFN00000_00-PLFN000000100000.pkg",
     "versions": [
-      "https://store.brewology.com/dl/32989/IV0001-PLFN00000_00-PLFN000000100000.pkg"
+      "https://store.brewology.com/dl/33115/IV0001-PLFN00000_00-PLFN000000100000.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/412/icon-5ef5cef80c61.png",
     "description_source": "Brewology",
@@ -1808,9 +1808,9 @@
     "c": "Ferramentas",
     "d": "Start the app once and it writes /data/p2f/config.ini. Edit that over FTP with the server's address (http or https), a token made on the server, and the folder to save into, then start the app again. A certificate from Let's Encrypt or another public CA works as it is. For a private CA or a self-signed certificate, put the PEM file on the PS4 and give its path as ca. If the server's name only exists on your own network or VPN, set dns to a DNS server that knows it. HTTPS needs the PS4's clock to be right.",
     "u": "https://store.brewology.com/ps4/p2ps/",
-    "pkg": "https://store.brewology.com/dl/32127/p2f-ps4-v1.06.pkg",
+    "pkg": "https://store.brewology.com/dl/33067/p2f-ps4-v1.07.pkg",
     "versions": [
-      "https://store.brewology.com/dl/32127/p2f-ps4-v1.06.pkg"
+      "https://store.brewology.com/dl/33067/p2f-ps4-v1.07.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/5137/icon-174eea0ff88b.png",
     "description_source": "Brewology",
@@ -1825,9 +1825,9 @@
     "c": "Ferramentas",
     "d": "Install the companion app and open it once. It puts the payload in place and adds it to GoldHEN's AutoRun list, so after a restart with GoldHEN you get a \"OneFamily Daemon Active\" notification. Back in the app you can calibrate stick drift: it watches the sticks at rest for about three seconds and sets the dead zone to match. There's also a rumble test, button remapping for generic HID pads, and settings for dead zones, trigger thresholds, swapping bumpers with triggers and the Switch button layout. Everything is kept in /data/onefamily/.",
     "u": "https://store.brewology.com/ps4/onefamily/",
-    "pkg": "https://store.brewology.com/dl/31726/onefamily_companion.pkg",
+    "pkg": "https://store.brewology.com/dl/33167/onefamily_companion.pkg",
     "versions": [
-      "https://store.brewology.com/dl/31726/onefamily_companion.pkg"
+      "https://store.brewology.com/dl/33167/onefamily_companion.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/447/icon-e2ef3f05d4b8.png",
     "description_source": "Brewology",
