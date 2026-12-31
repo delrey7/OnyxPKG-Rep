@@ -1825,9 +1825,9 @@
     "c": "Ferramentas",
     "d": "Install the companion app and open it once. It puts the payload in place and adds it to GoldHEN's AutoRun list, so after a restart with GoldHEN you get a \"OneFamily Daemon Active\" notification. Back in the app you can calibrate stick drift: it watches the sticks at rest for about three seconds and sets the dead zone to match. There's also a rumble test, button remapping for generic HID pads, and settings for dead zones, trigger thresholds, swapping bumpers with triggers and the Switch button layout. Everything is kept in /data/onefamily/.",
     "u": "https://store.brewology.com/ps4/onefamily/",
-    "pkg": "https://store.brewology.com/dl/33167/onefamily_companion.pkg",
+    "pkg": "https://store.brewology.com/dl/33454/onefamily_companion.pkg",
     "versions": [
-      "https://store.brewology.com/dl/33167/onefamily_companion.pkg"
+      "https://store.brewology.com/dl/33454/onefamily_companion.pkg"
     ],
     "image": "https://store.brewology.com/v2/shots/ps4/447/icon-e2ef3f05d4b8.png",
     "description_source": "Brewology",
