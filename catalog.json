@@ -1976,13 +1976,13 @@
   {
     "n": "STORM",
     "c": "Ferramentas",
-    "d": "| Файл | Размер | SHA-256 || --- | --- | --- || SHA256SUMS.txt | 100 Б | 9C5B3F1A39540F87C383EADBB22DD2F9350A98355C17AF78CDAA82411429F066 || STORM_PS4_PKG_INSTALLER_2.1.4.pkg | 7.31 МБ | E3FD5496B74A9C8634A51A92906F5B3F0240E0C169C2C206EAD7F9DAB1EF56A3 |",
+    "d": "💡 Релиз 2.3.0 - Новая 3D PBR-иконка приложения и обновленные фоновые ресурсы PS4 (sce_sys), объемные кристальные иконки вкладок в стиле STORM PRISM 5.0.0 с темной темой STORM MIDNIGHT по умолчанию, а также комплексный аудит стабильности, безопасности и надежности HTTP-сервера, SceBgft, PRX-демона и рендерера.",
     "u": "https://store.brewology.com/ps4/storm/",
-    "pkg": "https://store.brewology.com/dl/32244/STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
+    "pkg": "https://store.brewology.com/dl/33560/STORM_PS4_PKG_INSTALLER_2.3.0.pkg",
     "versions": [
-      "https://store.brewology.com/dl/32244/STORM_PS4_PKG_INSTALLER_2.1.4.pkg"
+      "https://store.brewology.com/dl/33560/STORM_PS4_PKG_INSTALLER_2.3.0.pkg"
     ],
-    "image": "https://store.brewology.com/v2/shots/ps4/432/icon-1bee2ff005f9.png",
+    "image": "https://store.brewology.com/v2/shots/ps4/432/icon-6f4fcf053569.png",
     "description_source": "Brewology",
     "descriptions": {
       "pt": "Recebe pacotes pela rede e gerencia downloads em segundo plano.",
@@ -3427,5 +3427,17 @@
     ],
     "v": "v1.01",
     "developer": "Salru13"
+  },
+  {
+    "n": "Zynex Screen Recorder",
+    "c": "Aplicativos",
+    "d": "With a simple and user-friendly interface, Zynex makes recording easier than ever. Start recording with one button, choose your preferred video quality, and save your recordings directly to your PS4 storage or an external USB drive.",
+    "u": "https://store.brewology.com/ps4/zynex-screen-recorder/",
+    "pkg": "https://store.brewology.com/dl/33638/Zynex-Screen-Recorder-v01.10_brewology_com.pkg",
+    "versions": [
+      "https://store.brewology.com/dl/33638/Zynex-Screen-Recorder-v01.10_brewology_com.pkg"
+    ],
+    "description_source": "Brewology",
+    "image": "https://store.brewology.com/v2/shots/ps4/8311/icon-46ac40ca0dfd.png"
   }
 ]
